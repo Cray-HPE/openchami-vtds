@@ -1,0 +1,134 @@
+2026-12-07T14:52:23-0600 management-001 NetworkManager[761]: <info>  [1796676743.4574] manager: (podman0): new Bridge device (/org/freedesktop/NetworkManager/Devices/6)
+2026-12-07T14:52:23-0600 management-001 NetworkManager[761]: <info>  [1796676743.4724] manager: (veth0): new Veth device (/org/freedesktop/NetworkManager/Devices/7)
+2026-12-07T14:52:23-0600 management-001 NetworkManager[761]: <info>  [1796676743.4767] device (podman0): carrier: link connected
+2026-12-07T14:52:23-0600 management-001 NetworkManager[761]: <info>  [1796676743.4769] device (veth0): carrier: link connected
+2026-12-07T14:52:23-0600 management-001 NetworkManager[761]: <info>  [1796676743.4789] device (podman0): state change: unmanaged -> unavailable (reason 'connection-assumed', managed-type: 'external')
+2026-12-07T14:52:23-0600 management-001 NetworkManager[761]: <info>  [1796676743.4795] device (podman0): state change: unavailable -> disconnected (reason 'connection-assumed', managed-type: 'external')
+2026-12-07T14:52:23-0600 management-001 NetworkManager[761]: <info>  [1796676743.4801] device (podman0): Activation: starting connection 'podman0' (f494c128-c839-4d5f-acac-3361949efc0e)
+2026-12-07T14:52:23-0600 management-001 NetworkManager[761]: <info>  [1796676743.4803] device (podman0): state change: disconnected -> prepare (reason 'none', managed-type: 'external')
+2026-12-07T14:52:23-0600 management-001 NetworkManager[761]: <info>  [1796676743.4804] device (podman0): state change: prepare -> config (reason 'none', managed-type: 'external')
+2026-12-07T14:52:23-0600 management-001 NetworkManager[761]: <info>  [1796676743.4806] device (podman0): state change: config -> ip-config (reason 'none', managed-type: 'external')
+2026-12-07T14:52:23-0600 management-001 NetworkManager[761]: <info>  [1796676743.4808] device (podman0): state change: ip-config -> ip-check (reason 'none', managed-type: 'external')
+2026-12-07T14:52:23-0600 management-001 NetworkManager[761]: <info>  [1796676743.5045] device (podman0): state change: ip-check -> secondaries (reason 'none', managed-type: 'external')
+2026-12-07T14:52:23-0600 management-001 NetworkManager[761]: <info>  [1796676743.5050] device (podman0): state change: secondaries -> activated (reason 'none', managed-type: 'external')
+2026-12-07T14:52:23-0600 management-001 NetworkManager[761]: <info>  [1796676743.5056] device (podman0): Activation: successful, device activated.
+2026-12-07T14:52:27-0600 management-001 NetworkManager[761]: <info>  [1796676747.2223] manager: (veth1): new Veth device (/org/freedesktop/NetworkManager/Devices/8)
+2026-12-07T14:52:27-0600 management-001 NetworkManager[761]: <info>  [1796676747.2240] device (veth1): carrier: link connected
+2026-12-07T14:53:47-0600 management-001 NetworkManager[761]: <info>  [1796676827.4576] manager: (podman1): new Bridge device (/org/freedesktop/NetworkManager/Devices/9)
+2026-12-07T14:53:47-0600 management-001 NetworkManager[761]: <info>  [1796676827.4607] manager: (veth2): new Veth device (/org/freedesktop/NetworkManager/Devices/10)
+2026-12-07T14:53:47-0600 management-001 NetworkManager[761]: <info>  [1796676827.4715] device (veth2): carrier: link connected
+2026-12-07T14:53:47-0600 management-001 NetworkManager[761]: <info>  [1796676827.4721] device (podman1): carrier: link connected
+2026-12-07T14:53:47-0600 management-001 NetworkManager[761]: <info>  [1796676827.4730] manager: (podman4): new Bridge device (/org/freedesktop/NetworkManager/Devices/11)
+2026-12-07T14:53:47-0600 management-001 NetworkManager[761]: <info>  [1796676827.4783] manager: (veth3): new Veth device (/org/freedesktop/NetworkManager/Devices/12)
+2026-12-07T14:53:47-0600 management-001 NetworkManager[761]: <info>  [1796676827.4823] device (veth3): carrier: link connected
+2026-12-07T14:53:47-0600 management-001 NetworkManager[761]: <info>  [1796676827.4826] device (podman4): carrier: link connected
+2026-12-07T14:53:47-0600 management-001 NetworkManager[761]: <info>  [1796676827.4955] device (podman4): state change: unmanaged -> unavailable (reason 'connection-assumed', managed-type: 'external')
+2026-12-07T14:53:47-0600 management-001 NetworkManager[761]: <info>  [1796676827.4994] device (podman4): state change: unavailable -> disconnected (reason 'connection-assumed', managed-type: 'external')
+2026-12-07T14:53:47-0600 management-001 NetworkManager[761]: <info>  [1796676827.5011] device (podman4): Activation: starting connection 'podman4' (6cc537b1-e4e8-40b8-a238-ddfdf0edc277)
+2026-12-07T14:53:47-0600 management-001 NetworkManager[761]: <info>  [1796676827.5014] device (podman4): state change: disconnected -> prepare (reason 'none', managed-type: 'external')
+2026-12-07T14:53:47-0600 management-001 NetworkManager[761]: <info>  [1796676827.5026] device (podman4): state change: prepare -> config (reason 'none', managed-type: 'external')
+2026-12-07T14:53:47-0600 management-001 NetworkManager[761]: <info>  [1796676827.5029] device (podman4): state change: config -> ip-config (reason 'none', managed-type: 'external')
+2026-12-07T14:53:47-0600 management-001 NetworkManager[761]: <info>  [1796676827.5033] device (podman4): state change: ip-config -> ip-check (reason 'none', managed-type: 'external')
+2026-12-07T14:53:47-0600 management-001 NetworkManager[761]: <info>  [1796676827.5084] device (podman1): state change: unmanaged -> unavailable (reason 'connection-assumed', managed-type: 'external')
+2026-12-07T14:53:47-0600 management-001 NetworkManager[761]: <info>  [1796676827.5103] device (podman1): state change: unavailable -> disconnected (reason 'connection-assumed', managed-type: 'external')
+2026-12-07T14:53:47-0600 management-001 NetworkManager[761]: <info>  [1796676827.5111] device (podman1): Activation: starting connection 'podman1' (eaab2588-ff4b-4393-91de-93e67118747d)
+2026-12-07T14:53:47-0600 management-001 NetworkManager[761]: <info>  [1796676827.5112] device (podman1): state change: disconnected -> prepare (reason 'none', managed-type: 'external')
+2026-12-07T14:53:47-0600 management-001 NetworkManager[761]: <info>  [1796676827.5114] device (podman1): state change: prepare -> config (reason 'none', managed-type: 'external')
+2026-12-07T14:53:47-0600 management-001 NetworkManager[761]: <info>  [1796676827.5115] device (podman1): state change: config -> ip-config (reason 'none', managed-type: 'external')
+2026-12-07T14:53:47-0600 management-001 NetworkManager[761]: <info>  [1796676827.5116] device (podman1): state change: ip-config -> ip-check (reason 'none', managed-type: 'external')
+2026-12-07T14:53:47-0600 management-001 NetworkManager[761]: <info>  [1796676827.5244] device (podman4): state change: ip-check -> secondaries (reason 'none', managed-type: 'external')
+2026-12-07T14:53:47-0600 management-001 NetworkManager[761]: <info>  [1796676827.5247] device (podman1): state change: ip-check -> secondaries (reason 'none', managed-type: 'external')
+2026-12-07T14:53:47-0600 management-001 NetworkManager[761]: <info>  [1796676827.5249] device (podman4): state change: secondaries -> activated (reason 'none', managed-type: 'external')
+2026-12-07T14:53:47-0600 management-001 NetworkManager[761]: <info>  [1796676827.5254] device (podman4): Activation: successful, device activated.
+2026-12-07T14:53:47-0600 management-001 NetworkManager[761]: <info>  [1796676827.5259] device (podman1): state change: secondaries -> activated (reason 'none', managed-type: 'external')
+2026-12-07T14:53:47-0600 management-001 NetworkManager[761]: <info>  [1796676827.5262] device (podman1): Activation: successful, device activated.
+2026-12-07T14:53:49-0600 management-001 NetworkManager[761]: <info>  [1796676829.1946] manager: (veth4): new Veth device (/org/freedesktop/NetworkManager/Devices/13)
+2026-12-07T14:53:49-0600 management-001 NetworkManager[761]: <info>  [1796676829.1954] device (veth4): carrier: link connected
+2026-12-07T14:53:49-0600 management-001 NetworkManager[761]: <info>  [1796676829.2007] manager: (veth5): new Veth device (/org/freedesktop/NetworkManager/Devices/14)
+2026-12-07T14:53:49-0600 management-001 NetworkManager[761]: <info>  [1796676829.2079] device (veth5): carrier: link connected
+2026-12-07T14:53:49-0600 management-001 NetworkManager[761]: <info>  [1796676829.8304] manager: (podman3): new Bridge device (/org/freedesktop/NetworkManager/Devices/15)
+2026-12-07T14:53:49-0600 management-001 NetworkManager[761]: <info>  [1796676829.8349] manager: (veth6): new Veth device (/org/freedesktop/NetworkManager/Devices/16)
+2026-12-07T14:53:49-0600 management-001 NetworkManager[761]: <info>  [1796676829.8374] device (veth6): carrier: link connected
+2026-12-07T14:53:49-0600 management-001 NetworkManager[761]: <info>  [1796676829.8376] device (podman3): carrier: link connected
+2026-12-07T14:53:49-0600 management-001 NetworkManager[761]: <info>  [1796676829.8538] device (podman3): state change: unmanaged -> unavailable (reason 'connection-assumed', managed-type: 'external')
+2026-12-07T14:53:49-0600 management-001 NetworkManager[761]: <info>  [1796676829.8544] device (podman3): state change: unavailable -> disconnected (reason 'connection-assumed', managed-type: 'external')
+2026-12-07T14:53:49-0600 management-001 NetworkManager[761]: <info>  [1796676829.8552] device (podman3): Activation: starting connection 'podman3' (4884cfc4-3eb0-4e25-b46d-09191b606ff3)
+2026-12-07T14:53:49-0600 management-001 NetworkManager[761]: <info>  [1796676829.8553] device (podman3): state change: disconnected -> prepare (reason 'none', managed-type: 'external')
+2026-12-07T14:53:49-0600 management-001 NetworkManager[761]: <info>  [1796676829.8556] device (podman3): state change: prepare -> config (reason 'none', managed-type: 'external')
+2026-12-07T14:53:49-0600 management-001 NetworkManager[761]: <info>  [1796676829.8564] device (podman3): state change: config -> ip-config (reason 'none', managed-type: 'external')
+2026-12-07T14:53:49-0600 management-001 NetworkManager[761]: <info>  [1796676829.8569] device (podman3): state change: ip-config -> ip-check (reason 'none', managed-type: 'external')
+2026-12-07T14:53:49-0600 management-001 NetworkManager[761]: <info>  [1796676829.8585] device (podman3): state change: ip-check -> secondaries (reason 'none', managed-type: 'external')
+2026-12-07T14:53:49-0600 management-001 NetworkManager[761]: <info>  [1796676829.8587] device (podman3): state change: secondaries -> activated (reason 'none', managed-type: 'external')
+2026-12-07T14:53:49-0600 management-001 NetworkManager[761]: <info>  [1796676829.8592] device (podman3): Activation: successful, device activated.
+2026-12-07T14:53:53-0600 management-001 NetworkManager[761]: <info>  [1796676833.0149] device (veth7): carrier: link connected
+2026-12-07T14:53:53-0600 management-001 NetworkManager[761]: <info>  [1796676833.0153] manager: (veth7): new Veth device (/org/freedesktop/NetworkManager/Devices/17)
+2026-12-07T14:53:53-0600 management-001 NetworkManager[761]: <info>  [1796676833.8931] device (veth7): carrier: link connected
+2026-12-07T14:53:53-0600 management-001 NetworkManager[761]: <info>  [1796676833.8936] manager: (veth7): new Veth device (/org/freedesktop/NetworkManager/Devices/18)
+2026-12-07T14:53:55-0600 management-001 NetworkManager[761]: <info>  [1796676835.9443] manager: (veth8): new Veth device (/org/freedesktop/NetworkManager/Devices/19)
+2026-12-07T14:53:55-0600 management-001 NetworkManager[761]: <info>  [1796676835.9508] device (veth8): carrier: link connected
+2026-12-07T14:53:57-0600 management-001 NetworkManager[761]: <info>  [1796676837.6076] device (veth9): carrier: link connected
+2026-12-07T14:53:57-0600 management-001 NetworkManager[761]: <info>  [1796676837.6079] manager: (veth9): new Veth device (/org/freedesktop/NetworkManager/Devices/20)
+2026-12-07T14:53:57-0600 management-001 NetworkManager[761]: <info>  [1796676837.8461] manager: (veth10): new Veth device (/org/freedesktop/NetworkManager/Devices/21)
+2026-12-07T14:53:57-0600 management-001 NetworkManager[761]: <info>  [1796676837.8471] device (veth10): carrier: link connected
+2026-12-07T14:54:40-0600 management-001 NetworkManager[761]: <info>  [1796676880.7920] device (veth8): carrier: link connected
+2026-12-07T14:54:40-0600 management-001 NetworkManager[761]: <info>  [1796676880.7925] manager: (veth8): new Veth device (/org/freedesktop/NetworkManager/Devices/22)
+2026-12-07T14:54:44-0600 management-001 NetworkManager[761]: <info>  [1796676884.3654] device (veth8): carrier: link connected
+2026-12-07T14:54:44-0600 management-001 NetworkManager[761]: <info>  [1796676884.3658] manager: (veth8): new Veth device (/org/freedesktop/NetworkManager/Devices/23)
+2026-12-07T14:54:47-0600 management-001 NetworkManager[761]: <info>  [1796676887.6391] device (podman2): carrier: link connected
+2026-12-07T14:54:47-0600 management-001 NetworkManager[761]: <info>  [1796676887.6395] manager: (podman2): new Bridge device (/org/freedesktop/NetworkManager/Devices/24)
+2026-12-07T14:54:47-0600 management-001 NetworkManager[761]: <info>  [1796676887.6403] device (veth8): carrier: link connected
+2026-12-07T14:54:47-0600 management-001 NetworkManager[761]: <info>  [1796676887.6406] manager: (veth8): new Veth device (/org/freedesktop/NetworkManager/Devices/25)
+2026-12-07T14:54:47-0600 management-001 NetworkManager[761]: <info>  [1796676887.6589] device (podman2): state change: unmanaged -> unavailable (reason 'connection-assumed', managed-type: 'external')
+2026-12-07T14:54:47-0600 management-001 NetworkManager[761]: <info>  [1796676887.6593] device (podman2): state change: unavailable -> disconnected (reason 'connection-assumed', managed-type: 'external')
+2026-12-07T14:54:47-0600 management-001 NetworkManager[761]: <info>  [1796676887.6599] device (podman2): Activation: starting connection 'podman2' (bb6bf677-bc7b-4897-8c27-b110fd2ffa38)
+2026-12-07T14:54:47-0600 management-001 NetworkManager[761]: <info>  [1796676887.6600] device (podman2): state change: disconnected -> prepare (reason 'none', managed-type: 'external')
+2026-12-07T14:54:47-0600 management-001 NetworkManager[761]: <info>  [1796676887.6603] device (podman2): state change: prepare -> config (reason 'none', managed-type: 'external')
+2026-12-07T14:54:47-0600 management-001 NetworkManager[761]: <info>  [1796676887.6607] device (podman2): state change: config -> ip-config (reason 'none', managed-type: 'external')
+2026-12-07T14:54:47-0600 management-001 NetworkManager[761]: <info>  [1796676887.6617] device (podman2): state change: ip-config -> ip-check (reason 'none', managed-type: 'external')
+2026-12-07T14:54:47-0600 management-001 NetworkManager[761]: <info>  [1796676887.6841] device (podman2): state change: ip-check -> secondaries (reason 'none', managed-type: 'external')
+2026-12-07T14:54:47-0600 management-001 NetworkManager[761]: <info>  [1796676887.6844] device (podman2): state change: secondaries -> activated (reason 'none', managed-type: 'external')
+2026-12-07T14:54:47-0600 management-001 NetworkManager[761]: <info>  [1796676887.6850] device (podman2): Activation: successful, device activated.
+2026-12-07T14:54:47-0600 management-001 NetworkManager[761]: <info>  [1796676887.7814] manager: (veth11): new Veth device (/org/freedesktop/NetworkManager/Devices/26)
+2026-12-07T14:54:47-0600 management-001 NetworkManager[761]: <info>  [1796676887.7858] device (veth11): carrier: link connected
+2026-12-07T14:54:47-0600 management-001 NetworkManager[761]: <info>  [1796676887.7864] device (veth12): carrier: link connected
+2026-12-07T14:54:47-0600 management-001 NetworkManager[761]: <info>  [1796676887.7867] manager: (veth12): new Veth device (/org/freedesktop/NetworkManager/Devices/27)
+2026-12-07T15:09:59-0600 management-001 NetworkManager[761]: <info>  [1796677799.2775] audit: op="connection-update" uuid="2af600de-f43c-4f79-8d8d-f7066fe4c619" name="enp1s0" args="ipv4.dns,connection.timestamp" pid=87449 uid=0 result="success"
+2026-12-07T15:09:59-0600 management-001 NetworkManager[761]: <info>  [1796677799.3295] device (enp1s0): state change: activated -> deactivating (reason 'user-requested', managed-type: 'full')
+2026-12-07T15:09:59-0600 management-001 NetworkManager[761]: <info>  [1796677799.3309] audit: op="connection-deactivate" uuid="2af600de-f43c-4f79-8d8d-f7066fe4c619" name="enp1s0" pid=87455 uid=0 result="success"
+2026-12-07T15:09:59-0600 management-001 NetworkManager[761]: <info>  [1796677799.3616] device (enp1s0): state change: deactivating -> disconnected (reason 'user-requested', managed-type: 'full')
+2026-12-07T15:09:59-0600 management-001 NetworkManager[761]: <info>  [1796677799.4389] agent-manager: agent[46732993867226d2,:1.327/nmcli-connect/0]: agent registered
+2026-12-07T15:09:59-0600 management-001 NetworkManager[761]: <info>  [1796677799.4408] device (enp1s0): Activation: starting connection 'enp1s0' (2af600de-f43c-4f79-8d8d-f7066fe4c619)
+2026-12-07T15:09:59-0600 management-001 NetworkManager[761]: <info>  [1796677799.4411] audit: op="connection-activate" uuid="2af600de-f43c-4f79-8d8d-f7066fe4c619" name="enp1s0" pid=87470 uid=0 result="success"
+2026-12-07T15:09:59-0600 management-001 NetworkManager[761]: <info>  [1796677799.4414] device (enp1s0): state change: disconnected -> prepare (reason 'none', managed-type: 'full')
+2026-12-07T15:09:59-0600 management-001 NetworkManager[761]: <info>  [1796677799.4426] device (enp1s0): state change: prepare -> config (reason 'none', managed-type: 'full')
+2026-12-07T15:09:59-0600 management-001 NetworkManager[761]: <info>  [1796677799.4435] device (enp1s0): state change: config -> ip-config (reason 'none', managed-type: 'full')
+2026-12-07T15:09:59-0600 management-001 NetworkManager[761]: <info>  [1796677799.4455] device (enp1s0): state change: ip-config -> ip-check (reason 'none', managed-type: 'full')
+2026-12-07T15:09:59-0600 management-001 NetworkManager[761]: <info>  [1796677799.4477] device (enp1s0): state change: ip-check -> secondaries (reason 'none', managed-type: 'full')
+2026-12-07T15:09:59-0600 management-001 NetworkManager[761]: <info>  [1796677799.4482] device (enp1s0): state change: secondaries -> activated (reason 'none', managed-type: 'full')
+2026-12-07T15:09:59-0600 management-001 NetworkManager[761]: <info>  [1796677799.4493] device (enp1s0): Activation: successful, device activated.
+2026-12-07T15:09:59-0600 management-001 NetworkManager[761]: <info>  [1796677799.5160] audit: op="connection-update" uuid="2898be98-8bbc-4e00-a963-e645b20d2920" name="lo" args="ipv4.dns" pid=87486 uid=0 result="success"
+2026-12-07T15:09:59-0600 management-001 NetworkManager[761]: <info>  [1796677799.5734] audit: op="connection-update" uuid="2898be98-8bbc-4e00-a963-e645b20d2920" name="lo" args="ipv4.dns-search" pid=87496 uid=0 result="success"
+2026-12-07T15:09:59-0600 management-001 NetworkManager[761]: <info>  [1796677799.6282] device (lo): state change: activated -> deactivating (reason 'user-requested', managed-type: 'full')
+2026-12-07T15:09:59-0600 management-001 NetworkManager[761]: <info>  [1796677799.6293] audit: op="connection-deactivate" uuid="2898be98-8bbc-4e00-a963-e645b20d2920" name="lo" pid=87502 uid=0 result="success"
+2026-12-07T15:09:59-0600 management-001 NetworkManager[761]: <info>  [1796677799.6339] device (lo): state change: deactivating -> disconnected (reason 'user-requested', managed-type: 'full')
+2026-12-07T15:09:59-0600 management-001 NetworkManager[761]: <info>  [1796677799.6514] device (lo): Activation: starting connection 'lo' (7511f7b9-3863-4234-a534-960cceece9d4)
+2026-12-07T15:09:59-0600 management-001 NetworkManager[761]: <info>  [1796677799.6517] device (lo): state change: disconnected -> prepare (reason 'none', managed-type: 'external')
+2026-12-07T15:09:59-0600 management-001 NetworkManager[761]: <info>  [1796677799.6520] device (lo): state change: prepare -> config (reason 'none', managed-type: 'external')
+2026-12-07T15:09:59-0600 management-001 NetworkManager[761]: <info>  [1796677799.6532] device (lo): state change: config -> ip-config (reason 'none', managed-type: 'external')
+2026-12-07T15:09:59-0600 management-001 NetworkManager[761]: <info>  [1796677799.6534] device (lo): state change: ip-config -> ip-check (reason 'none', managed-type: 'external')
+2026-12-07T15:09:59-0600 management-001 NetworkManager[761]: <info>  [1796677799.6561] device (lo): state change: ip-check -> secondaries (reason 'none', managed-type: 'external')
+2026-12-07T15:09:59-0600 management-001 NetworkManager[761]: <info>  [1796677799.6563] device (lo): state change: secondaries -> activated (reason 'none', managed-type: 'external')
+2026-12-07T15:09:59-0600 management-001 NetworkManager[761]: <info>  [1796677799.6568] device (lo): Activation: successful, device activated.
+2026-12-07T15:09:59-0600 management-001 NetworkManager[761]: <info>  [1796677799.7071] agent-manager: agent[f75872db4c1da041,:1.335/nmcli-connect/0]: agent registered
+2026-12-07T15:09:59-0600 management-001 NetworkManager[761]: <info>  [1796677799.7086] device (lo): disconnecting for new activation request.
+2026-12-07T15:09:59-0600 management-001 NetworkManager[761]: <info>  [1796677799.7086] device (lo): state change: activated -> deactivating (reason 'new-activation', managed-type: 'full')
+2026-12-07T15:09:59-0600 management-001 NetworkManager[761]: <info>  [1796677799.7095] audit: op="connection-activate" uuid="2898be98-8bbc-4e00-a963-e645b20d2920" name="lo" pid=87517 uid=0 result="success"
+2026-12-07T15:09:59-0600 management-001 NetworkManager[761]: <info>  [1796677799.7104] device (lo): state change: deactivating -> disconnected (reason 'new-activation', managed-type: 'full')
+2026-12-07T15:09:59-0600 management-001 NetworkManager[761]: <info>  [1796677799.7118] device (lo): Activation: starting connection 'lo' (2898be98-8bbc-4e00-a963-e645b20d2920)
+2026-12-07T15:09:59-0600 management-001 NetworkManager[761]: <info>  [1796677799.7128] device (lo): state change: disconnected -> prepare (reason 'none', managed-type: 'full')
+2026-12-07T15:09:59-0600 management-001 NetworkManager[761]: <info>  [1796677799.7130] device (lo): state change: prepare -> config (reason 'none', managed-type: 'full')
+2026-12-07T15:09:59-0600 management-001 NetworkManager[761]: <info>  [1796677799.7135] device (lo): state change: config -> ip-config (reason 'none', managed-type: 'full')
+2026-12-07T15:09:59-0600 management-001 NetworkManager[761]: <info>  [1796677799.7203] device (lo): state change: ip-config -> ip-check (reason 'none', managed-type: 'full')
+2026-12-07T15:09:59-0600 management-001 NetworkManager[761]: <info>  [1796677799.7225] device (lo): state change: ip-check -> secondaries (reason 'none', managed-type: 'full')
+2026-12-07T15:09:59-0600 management-001 NetworkManager[761]: <info>  [1796677799.7227] device (lo): state change: secondaries -> activated (reason 'none', managed-type: 'full')
+2026-12-07T15:09:59-0600 management-001 NetworkManager[761]: <info>  [1796677799.7231] device (lo): Activation: successful, device activated.

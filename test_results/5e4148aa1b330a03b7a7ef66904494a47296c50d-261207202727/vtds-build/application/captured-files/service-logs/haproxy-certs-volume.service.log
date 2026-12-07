@@ -1,0 +1,4 @@
+2026-12-07T14:53:45-0600 management-001 systemd[1]: Starting haproxy-certs Volume...
+2026-12-07T14:53:45-0600 management-001 podman[38614]: 2026-12-07 14:53:45.123924348 -0600 CST m=+0.079992873 volume create haproxy-certs
+2026-12-07T14:53:45-0600 management-001 haproxy-certs-volume[38614]: haproxy-certs
+2026-12-07T14:53:45-0600 management-001 systemd[1]: Finished haproxy-certs Volume.

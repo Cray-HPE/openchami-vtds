@@ -1,0 +1,4 @@
+2026-12-07T14:53:49-0600 management-001 systemd[1]: Starting Extract and trust OpenCHAMI root CA certificate...
+2026-12-07T14:53:49-0600 management-001 sh[39350]: Error: "/root_ca/root_ca.crt" could not be found on container step-ca: no such file or directory
+2026-12-07T14:53:51-0600 management-001 sh[39524]: Error: "/root_ca/root_ca.crt" could not be found on container step-ca: no such file or directory
+2026-12-07T14:53:53-0600 management-001 systemd[1]: Finished Extract and trust OpenCHAMI root CA certificate.

@@ -1,0 +1,35 @@
+server4:
+# You can configure the specific interfaces that you want OpenCHAMI to
+# listen on by uncommenting the lines below and setting the interface
+#
+# The 'listen' setting is only known on the management node at
+# deployment time, so it is filled in by 'OpenCHAMI-Install.sh' not
+# templated like the rest of the content here.
+  listen:
+    - "%::MGMT_NET_HEAD_IFNAME::"
+  plugins:
+# You are able to set the IP address of the system in server_id as the
+# place to look for a DHCP server DNS is able to be set to whatever you
+# want but it is much easier if you keep it set so the server IP Router
+# is also able to be set to whatever your network router address is
+    - searchdomains: openchami.cluster
+    - server_id: 10.2.1.2
+    - dns: 10.2.1.2
+    - router: 10.2.1.2
+    - netmask: 255.255.255.0
+    - coresmd: |
+        svc_base_uri=https://demo.openchami.cluster:8443 
+        # Newer coredhcp configurations use 'ipxe_uri' to point to
+        # the full URI of the boot script.
+        ipxe_uri=http://10.2.1.2:8081/boot-service/bootscript  
+        ca_cert=/root_ca/root_ca.crt
+        cache_valid=30s
+        lease_time=1h
+        single_port=false
+# DHCP Settings
+    - bootloop: |
+        lease_file=/tmp/coredhcp.db
+        script_path=default
+        lease_time=5m
+        ipv4_start=10.2.1.32
+        ipv4_end=10.2.1.254 

@@ -1,0 +1,56 @@
+# The 'nodes.yaml' file for use in static discovery of managed nodes.
+#
+# Each BMC is discoverable on at least one discover network, the info
+# filled in by the template here is (arbitrarily) for the first
+# discovery network the BMC reside on (probably the only one, but not
+# necessarily)
+bmcs:
+- xname: x2000c0s0b0
+  mac: 52:54:00:d5:3b:2f
+  ip: 10.3.1.1
+  fqdn: x2000c0s0b0.openchami.cluster
+nodes:
+- name: x2000c0s0b0n0
+  nid: 1
+  xname: x2000c0s0b0n0
+  bmc: x2000c0s0b0
+  groups:
+    - compute
+  interfaces:
+  - mac_addr: 52:54:00:2d:d1:6d
+    ip_addrs:
+    - name: compnet
+      ip_addr: 10.2.1.32
+- name: x2000c0s0b0n1
+  nid: 2
+  xname: x2000c0s0b0n1
+  bmc: x2000c0s0b0
+  groups:
+    - compute
+  interfaces:
+  - mac_addr: 52:54:00:1a:55:66
+    ip_addrs:
+    - name: compnet
+      ip_addr: 10.2.1.33
+- name: x2000c0s0b0n2
+  nid: 3
+  xname: x2000c0s0b0n2
+  bmc: x2000c0s0b0
+  groups:
+    - compute
+  interfaces:
+  - mac_addr: 52:54:00:c2:18:77
+    ip_addrs:
+    - name: compnet
+      ip_addr: 10.2.1.34
+- name: x2000c0s0b0n3
+  nid: 4
+  xname: x2000c0s0b0n3
+  bmc: x2000c0s0b0
+  groups:
+    - compute
+  interfaces:
+  - mac_addr: 52:54:00:02:37:0a
+    ip_addrs:
+    - name: compnet
+      ip_addr: 10.2.1.35

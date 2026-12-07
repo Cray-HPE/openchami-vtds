@@ -1,0 +1,294 @@
+2026-12-07T14:53:53-0600 management-001 systemd[1]: Starting The acme-register container...
+2026-12-07T14:53:53-0600 management-001 acme-register[39818]: Trying to pull docker.io/neilpang/acme.sh:3.1.1...
+2026-12-07T14:53:54-0600 management-001 acme-register[39818]: Getting image source signatures
+2026-12-07T14:53:54-0600 management-001 acme-register[39818]: Copying blob sha256:72e812fe18e320676d4dc052ecbde237f13b42d82e64a10a302592b3b1186a95
+2026-12-07T14:53:54-0600 management-001 acme-register[39818]: Copying blob sha256:e1c05a122b77c6441e68e7cef923897e984d91f568a05d2ed81a11a201e4367b
+2026-12-07T14:53:54-0600 management-001 acme-register[39818]: Copying blob sha256:6c3421d9c005627f600f5a6a32b334d31329eafe6ad9767331229bace02fc960
+2026-12-07T14:53:54-0600 management-001 acme-register[39818]: Copying blob sha256:f18232174bc91741fdf3da96d85011092101a032a93a388b79e99e69c2d5c870
+2026-12-07T14:53:54-0600 management-001 acme-register[39818]: Copying blob sha256:b448fb97981449855efb4b9cc947d52b00f22539c0cf6a5ec154f03f719a9436
+2026-12-07T14:53:54-0600 management-001 acme-register[39818]: Copying blob sha256:542f0952a2820bbb28ffb4b0589016dd9ddee22536f98d245753af95021ef19c
+2026-12-07T14:53:54-0600 management-001 acme-register[39818]: Copying blob sha256:31ff36987a048d89b82fc20d5c3e76b993da9c83fbf0ded2b3bce69ef1c8def4
+2026-12-07T14:53:54-0600 management-001 acme-register[39818]: Copying blob sha256:687cadc8228054e59e85cf02cea21fe3bab10e86c8703364f6d3a6172d2f0828
+2026-12-07T14:53:54-0600 management-001 acme-register[39818]: Copying blob sha256:990dd09fbea839b7a381b548c85450d9c4379b83400b49ed06e8705db90b6f61
+2026-12-07T14:53:54-0600 management-001 acme-register[39818]: Copying blob sha256:b61740dc7be6814facffa33c6638cc40bc23ac6954d4fa4d857f0df1da422e1e
+2026-12-07T14:53:55-0600 management-001 acme-register[39818]: Copying config sha256:4e999b30cb1afa7dce13d4342ace7abb44dc0cabf7a9d51b01c1038405438356
+2026-12-07T14:53:55-0600 management-001 acme-register[39818]: Writing manifest to image destination
+2026-12-07T14:53:55-0600 management-001 podman[39818]: 2026-12-07 14:53:55.883182581 -0600 CST m=+2.357962214 container create f787ff34d5e28e929dfc727f3124274d593c060e162bf1e68569cb3b98401f8f (image=docker.io/neilpang/acme.sh:3.1.1, name=acme-register, org.opencontainers.image.description=A pure Unix shell script implementing ACME client protocol, PODMAN_SYSTEMD_UNIT=acme-register.service, org.opencontainers.image.revision=676d76696b616c0e013ad8a9be1aedd01e4e0204, org.opencontainers.image.url=https://github.com/acmesh-official/acme.sh, org.opencontainers.image.version=3.1.1, org.opencontainers.image.created=2025-04-23T18:50:28.513Z, org.opencontainers.image.source=https://github.com/acmesh-official/acme.sh, org.opencontainers.image.licenses=GPL-3.0, org.opencontainers.image.title=acme.sh)
+2026-12-07T14:53:55-0600 management-001 podman[39818]: 2026-12-07 14:53:55.861375236 -0600 CST m=+2.336154887 image pull 4e999b30cb1afa7dce13d4342ace7abb44dc0cabf7a9d51b01c1038405438356 docker.io/neilpang/acme.sh:3.1.1
+2026-12-07T14:53:56-0600 management-001 podman[39818]: 2026-12-07 14:53:56.328504101 -0600 CST m=+2.803283738 container init f787ff34d5e28e929dfc727f3124274d593c060e162bf1e68569cb3b98401f8f (image=docker.io/neilpang/acme.sh:3.1.1, name=acme-register, org.opencontainers.image.url=https://github.com/acmesh-official/acme.sh, org.opencontainers.image.version=3.1.1, org.opencontainers.image.description=A pure Unix shell script implementing ACME client protocol, org.opencontainers.image.source=https://github.com/acmesh-official/acme.sh, org.opencontainers.image.revision=676d76696b616c0e013ad8a9be1aedd01e4e0204, org.opencontainers.image.created=2025-04-23T18:50:28.513Z, org.opencontainers.image.licenses=GPL-3.0, PODMAN_SYSTEMD_UNIT=acme-register.service, org.opencontainers.image.title=acme.sh)
+2026-12-07T14:53:56-0600 management-001 podman[39818]: 2026-12-07 14:53:56.335094342 -0600 CST m=+2.809873974 container start f787ff34d5e28e929dfc727f3124274d593c060e162bf1e68569cb3b98401f8f (image=docker.io/neilpang/acme.sh:3.1.1, name=acme-register, org.opencontainers.image.created=2025-04-23T18:50:28.513Z, org.opencontainers.image.description=A pure Unix shell script implementing ACME client protocol, org.opencontainers.image.source=https://github.com/acmesh-official/acme.sh, org.opencontainers.image.licenses=GPL-3.0, PODMAN_SYSTEMD_UNIT=acme-register.service, org.opencontainers.image.revision=676d76696b616c0e013ad8a9be1aedd01e4e0204, org.opencontainers.image.title=acme.sh, org.opencontainers.image.url=https://github.com/acmesh-official/acme.sh, org.opencontainers.image.version=3.1.1)
+2026-12-07T14:53:56-0600 management-001 podman[39818]: 2026-12-07 14:53:56.344224929 -0600 CST m=+2.819004579 container attach f787ff34d5e28e929dfc727f3124274d593c060e162bf1e68569cb3b98401f8f (image=docker.io/neilpang/acme.sh:3.1.1, name=acme-register, org.opencontainers.image.description=A pure Unix shell script implementing ACME client protocol, org.opencontainers.image.licenses=GPL-3.0, org.opencontainers.image.revision=676d76696b616c0e013ad8a9be1aedd01e4e0204, org.opencontainers.image.title=acme.sh, org.opencontainers.image.source=https://github.com/acmesh-official/acme.sh, PODMAN_SYSTEMD_UNIT=acme-register.service, org.opencontainers.image.url=https://github.com/acmesh-official/acme.sh, org.opencontainers.image.version=3.1.1, org.opencontainers.image.created=2025-04-23T18:50:28.513Z)
+2026-12-07T14:53:56-0600 management-001 acme-register[40488]: [Mon Dec  7 20:53:56 UTC 2026] Using CA: https://step-ca:9000/acme/acme/directory
+2026-12-07T14:53:56-0600 management-001 acme-register[39818]: [Mon Dec  7 20:53:56 UTC 2026] Using CA: https://step-ca:9000/acme/acme/directory
+2026-12-07T14:53:56-0600 management-001 acme-register[40488]: [Mon Dec  7 20:53:56 UTC 2026] Standalone mode.
+2026-12-07T14:53:56-0600 management-001 acme-register[39818]: [Mon Dec  7 20:53:56 UTC 2026] Standalone mode.
+2026-12-07T14:53:56-0600 management-001 acme-register[40488]: [Mon Dec  7 20:53:56 UTC 2026] Account key creation OK.
+2026-12-07T14:53:56-0600 management-001 acme-register[39818]: [Mon Dec  7 20:53:56 UTC 2026] Account key creation OK.
+2026-12-07T14:53:56-0600 management-001 acme-register[40488]: [Mon Dec  7 20:53:56 UTC 2026] Registering account: https://step-ca:9000/acme/acme/directory
+2026-12-07T14:53:56-0600 management-001 acme-register[39818]: [Mon Dec  7 20:53:56 UTC 2026] Registering account: https://step-ca:9000/acme/acme/directory
+2026-12-07T14:53:57-0600 management-001 acme-register[40488]: [Mon Dec  7 20:53:57 UTC 2026] Registered
+2026-12-07T14:53:57-0600 management-001 acme-register[39818]: [Mon Dec  7 20:53:57 UTC 2026] Registered
+2026-12-07T14:53:57-0600 management-001 acme-register[40488]: [Mon Dec  7 20:53:57 UTC 2026] ACCOUNT_THUMBPRINT='Vf3QcdR6DF9cursFliNxVVlobT_zJT5D3C9WX9-zfsc'
+2026-12-07T14:53:57-0600 management-001 acme-register[39818]: [Mon Dec  7 20:53:57 UTC 2026] ACCOUNT_THUMBPRINT='Vf3QcdR6DF9cursFliNxVVlobT_zJT5D3C9WX9-zfsc'
+2026-12-07T14:53:57-0600 management-001 acme-register[40488]: [Mon Dec  7 20:53:57 UTC 2026] Creating domain key
+2026-12-07T14:53:57-0600 management-001 acme-register[39818]: [Mon Dec  7 20:53:57 UTC 2026] Creating domain key
+2026-12-07T14:53:57-0600 management-001 acme-register[40488]: [Mon Dec  7 20:53:57 UTC 2026] The domain key is here: /acme.sh/demo.openchami.cluster_ecc/demo.openchami.cluster.key
+2026-12-07T14:53:57-0600 management-001 acme-register[39818]: [Mon Dec  7 20:53:57 UTC 2026] The domain key is here: /acme.sh/demo.openchami.cluster_ecc/demo.openchami.cluster.key
+2026-12-07T14:53:57-0600 management-001 acme-register[40488]: [Mon Dec  7 20:53:57 UTC 2026] Single domain='demo.openchami.cluster'
+2026-12-07T14:53:57-0600 management-001 acme-register[39818]: [Mon Dec  7 20:53:57 UTC 2026] Single domain='demo.openchami.cluster'
+2026-12-07T14:53:57-0600 management-001 acme-register[40488]: [Mon Dec  7 20:53:57 UTC 2026] Getting webroot for domain='demo.openchami.cluster'
+2026-12-07T14:53:57-0600 management-001 acme-register[39818]: [Mon Dec  7 20:53:57 UTC 2026] Getting webroot for domain='demo.openchami.cluster'
+2026-12-07T14:53:57-0600 management-001 acme-register[39818]: [Mon Dec  7 20:53:57 UTC 2026] Verifying: demo.openchami.cluster
+2026-12-07T14:53:57-0600 management-001 acme-register[40488]: [Mon Dec  7 20:53:57 UTC 2026] Verifying: demo.openchami.cluster
+2026-12-07T14:53:57-0600 management-001 acme-register[40488]: [Mon Dec  7 20:53:57 UTC 2026] Standalone mode server
+2026-12-07T14:53:57-0600 management-001 acme-register[39818]: [Mon Dec  7 20:53:57 UTC 2026] Standalone mode server
+2026-12-07T14:53:59-0600 management-001 acme-register[40488]: [Mon Dec  7 20:53:59 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:53:59-0600 management-001 acme-register[39818]: [Mon Dec  7 20:53:59 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:53:59-0600 management-001 acme-register[40488]: [Mon Dec  7 20:53:59 UTC 2026] demo.openchami.cluster: Unknown status: . Verification error: 
+2026-12-07T14:53:59-0600 management-001 acme-register[39818]: [Mon Dec  7 20:53:59 UTC 2026] demo.openchami.cluster: Unknown status: . Verification error:
+2026-12-07T14:53:59-0600 management-001 acme-register[40488]: [Mon Dec  7 20:53:59 UTC 2026] Please add '--debug' or '--log' to see more information.
+2026-12-07T14:53:59-0600 management-001 acme-register[39818]: [Mon Dec  7 20:53:59 UTC 2026] Please add '--debug' or '--log' to see more information.
+2026-12-07T14:53:59-0600 management-001 acme-register[40488]: [Mon Dec  7 20:53:59 UTC 2026] See: https://github.com/acmesh-official/acme.sh/wiki/How-to-debug-acme.sh
+2026-12-07T14:53:59-0600 management-001 acme-register[39818]: [Mon Dec  7 20:53:59 UTC 2026] See: https://github.com/acmesh-official/acme.sh/wiki/How-to-debug-acme.sh
+2026-12-07T14:53:59-0600 management-001 acme-register[40488]: [Mon Dec  7 20:53:59 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:53:59-0600 management-001 acme-register[39818]: [Mon Dec  7 20:53:59 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:53:59-0600 management-001 acme-register[40488]: [Mon Dec  7 20:53:59 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:53:59-0600 management-001 acme-register[39818]: [Mon Dec  7 20:53:59 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:53:59-0600 management-001 acme-register[39818]: [Mon Dec  7 20:53:59 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:53:59-0600 management-001 acme-register[40488]: [Mon Dec  7 20:53:59 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:53:59-0600 management-001 acme-register[40488]: [Mon Dec  7 20:53:59 UTC 2026] Could not get nonce, let's try again.
+2026-12-07T14:53:59-0600 management-001 acme-register[39818]: [Mon Dec  7 20:53:59 UTC 2026] Could not get nonce, let's try again.
+2026-12-07T14:54:01-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:01 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:01-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:01 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:01-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:01 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:01-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:01 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:01-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:01 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:01-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:01 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:01-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:01 UTC 2026] Could not get nonce, let's try again.
+2026-12-07T14:54:01-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:01 UTC 2026] Could not get nonce, let's try again.
+2026-12-07T14:54:03-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:03 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:03-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:03 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:03-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:03 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:03-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:03 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:03-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:03 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:03-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:03 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:03-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:03 UTC 2026] Could not get nonce, let's try again.
+2026-12-07T14:54:03-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:03 UTC 2026] Could not get nonce, let's try again.
+2026-12-07T14:54:05-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:05 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:05-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:05 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:05-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:05 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:05-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:05 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:05-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:05 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:05-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:05 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:05-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:05 UTC 2026] Could not get nonce, let's try again.
+2026-12-07T14:54:05-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:05 UTC 2026] Could not get nonce, let's try again.
+2026-12-07T14:54:07-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:07 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:07-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:07 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:07-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:07 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:07-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:07 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:07-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:07 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:07-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:07 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:07-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:07 UTC 2026] Could not get nonce, let's try again.
+2026-12-07T14:54:07-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:07 UTC 2026] Could not get nonce, let's try again.
+2026-12-07T14:54:09-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:09 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:09-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:09 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:09-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:09 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:09-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:09 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:09-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:09 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:09-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:09 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:09-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:09 UTC 2026] Could not get nonce, let's try again.
+2026-12-07T14:54:09-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:09 UTC 2026] Could not get nonce, let's try again.
+2026-12-07T14:54:11-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:11 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:11-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:11 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:11-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:11 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:11-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:11 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:11-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:11 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:11-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:11 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:11-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:11 UTC 2026] Could not get nonce, let's try again.
+2026-12-07T14:54:11-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:11 UTC 2026] Could not get nonce, let's try again.
+2026-12-07T14:54:13-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:13 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:13-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:13 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:13-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:13 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:13-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:13 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:13-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:13 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:13-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:13 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:13-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:13 UTC 2026] Could not get nonce, let's try again.
+2026-12-07T14:54:13-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:13 UTC 2026] Could not get nonce, let's try again.
+2026-12-07T14:54:15-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:15 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:15-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:15 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:15-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:15 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:15-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:15 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:15-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:15 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:15-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:15 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:15-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:15 UTC 2026] Could not get nonce, let's try again.
+2026-12-07T14:54:15-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:15 UTC 2026] Could not get nonce, let's try again.
+2026-12-07T14:54:17-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:17 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:17-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:17 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:17-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:17 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:17-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:17 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:17-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:17 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:17-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:17 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:17-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:17 UTC 2026] Could not get nonce, let's try again.
+2026-12-07T14:54:17-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:17 UTC 2026] Could not get nonce, let's try again.
+2026-12-07T14:54:19-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:19 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:19-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:19 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:19-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:19 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:19-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:19 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:19-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:19 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:19-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:19 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:19-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:19 UTC 2026] Could not get nonce, let's try again.
+2026-12-07T14:54:19-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:19 UTC 2026] Could not get nonce, let's try again.
+2026-12-07T14:54:21-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:21 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:21-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:21 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:21-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:21 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:21-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:21 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:21-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:21 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:21-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:21 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:21-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:21 UTC 2026] Could not get nonce, let's try again.
+2026-12-07T14:54:21-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:21 UTC 2026] Could not get nonce, let's try again.
+2026-12-07T14:54:23-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:23 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:23-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:23 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:23-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:23 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:23-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:23 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:23-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:23 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:23-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:23 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:23-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:23 UTC 2026] Could not get nonce, let's try again.
+2026-12-07T14:54:23-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:23 UTC 2026] Could not get nonce, let's try again.
+2026-12-07T14:54:25-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:25 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:25-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:25 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:26-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:26 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:26-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:26 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:26-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:26 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:26-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:26 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:26-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:26 UTC 2026] Could not get nonce, let's try again.
+2026-12-07T14:54:26-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:26 UTC 2026] Could not get nonce, let's try again.
+2026-12-07T14:54:28-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:28 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:28-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:28 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:28-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:28 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:28-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:28 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:28-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:28 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:28-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:28 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:28-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:28 UTC 2026] Could not get nonce, let's try again.
+2026-12-07T14:54:28-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:28 UTC 2026] Could not get nonce, let's try again.
+2026-12-07T14:54:30-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:30 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:30-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:30 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:30-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:30 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:30-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:30 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:30-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:30 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:30-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:30 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:30-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:30 UTC 2026] Could not get nonce, let's try again.
+2026-12-07T14:54:30-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:30 UTC 2026] Could not get nonce, let's try again.
+2026-12-07T14:54:32-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:32 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:32-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:32 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:32-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:32 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:32-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:32 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:32-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:32 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:32-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:32 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:32-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:32 UTC 2026] Could not get nonce, let's try again.
+2026-12-07T14:54:32-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:32 UTC 2026] Could not get nonce, let's try again.
+2026-12-07T14:54:34-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:34 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:34-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:34 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:34-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:34 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:34-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:34 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:34-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:34 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:34-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:34 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:34-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:34 UTC 2026] Could not get nonce, let's try again.
+2026-12-07T14:54:34-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:34 UTC 2026] Could not get nonce, let's try again.
+2026-12-07T14:54:36-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:36 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:36-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:36 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:36-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:36 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:36-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:36 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:36-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:36 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:36-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:36 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:36-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:36 UTC 2026] Could not get nonce, let's try again.
+2026-12-07T14:54:36-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:36 UTC 2026] Could not get nonce, let's try again.
+2026-12-07T14:54:38-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:38 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:38-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:38 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:38-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:38 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:38-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:38 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:38-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:38 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:38-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:38 UTC 2026] Please refer to https://curl.haxx.se/libcurl/c/libcurl-errors.html for error code: 77
+2026-12-07T14:54:38-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:38 UTC 2026] Could not get nonce, let's try again.
+2026-12-07T14:54:38-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:38 UTC 2026] Could not get nonce, let's try again.
+2026-12-07T14:54:40-0600 management-001 acme-register[40488]: [Mon Dec  7 20:54:40 UTC 2026] Giving up sending to CA server after 20 retries.
+2026-12-07T14:54:40-0600 management-001 acme-register[39818]: [Mon Dec  7 20:54:40 UTC 2026] Giving up sending to CA server after 20 retries.
+2026-12-07T14:54:40-0600 management-001 podman[39818]: 2026-12-07 14:54:40.421020619 -0600 CST m=+46.895800253 container died f787ff34d5e28e929dfc727f3124274d593c060e162bf1e68569cb3b98401f8f (image=docker.io/neilpang/acme.sh:3.1.1, name=acme-register, org.opencontainers.image.version=3.1.1, org.opencontainers.image.source=https://github.com/acmesh-official/acme.sh, PODMAN_SYSTEMD_UNIT=acme-register.service, org.opencontainers.image.title=acme.sh, org.opencontainers.image.created=2025-04-23T18:50:28.513Z, org.opencontainers.image.description=A pure Unix shell script implementing ACME client protocol, org.opencontainers.image.licenses=GPL-3.0, org.opencontainers.image.revision=676d76696b616c0e013ad8a9be1aedd01e4e0204, org.opencontainers.image.url=https://github.com/acmesh-official/acme.sh)
+2026-12-07T14:54:40-0600 management-001 podman[39818]: 2026-12-07 14:54:40.524976858 -0600 CST m=+46.999756491 container remove f787ff34d5e28e929dfc727f3124274d593c060e162bf1e68569cb3b98401f8f (image=docker.io/neilpang/acme.sh:3.1.1, name=acme-register, org.opencontainers.image.title=acme.sh, org.opencontainers.image.description=A pure Unix shell script implementing ACME client protocol, org.opencontainers.image.url=https://github.com/acmesh-official/acme.sh, org.opencontainers.image.version=3.1.1, PODMAN_SYSTEMD_UNIT=acme-register.service, org.opencontainers.image.created=2025-04-23T18:50:28.513Z, org.opencontainers.image.licenses=GPL-3.0, org.opencontainers.image.revision=676d76696b616c0e013ad8a9be1aedd01e4e0204, org.opencontainers.image.source=https://github.com/acmesh-official/acme.sh)
+2026-12-07T14:54:40-0600 management-001 systemd[1]: acme-register.service: Main process exited, code=exited, status=1/FAILURE
+2026-12-07T14:54:40-0600 management-001 systemd[1]: acme-register.service: Failed with result 'exit-code'.
+2026-12-07T14:54:40-0600 management-001 systemd[1]: Failed to start The acme-register container.
+2026-12-07T14:54:40-0600 management-001 systemd[1]: acme-register.service: Consumed 5.161s CPU time.
+2026-12-07T14:54:40-0600 management-001 systemd[1]: acme-register.service: Scheduled restart job, restart counter is at 1.
+2026-12-07T14:54:40-0600 management-001 systemd[1]: Stopped The acme-register container.
+2026-12-07T14:54:40-0600 management-001 systemd[1]: acme-register.service: Consumed 5.161s CPU time.
+2026-12-07T14:54:40-0600 management-001 systemd[1]: Starting The acme-register container...
+2026-12-07T14:54:40-0600 management-001 podman[42715]: 2026-12-07 14:54:40.766742157 -0600 CST m=+0.042836453 container create cf638fde959d9edc8df9bbdcf86890187adf261ed67a8c4f49feec258270d345 (image=docker.io/neilpang/acme.sh:3.1.1, name=acme-register, org.opencontainers.image.licenses=GPL-3.0, PODMAN_SYSTEMD_UNIT=acme-register.service, org.opencontainers.image.source=https://github.com/acmesh-official/acme.sh, org.opencontainers.image.version=3.1.1, org.opencontainers.image.created=2025-04-23T18:50:28.513Z, org.opencontainers.image.description=A pure Unix shell script implementing ACME client protocol, org.opencontainers.image.url=https://github.com/acmesh-official/acme.sh, org.opencontainers.image.title=acme.sh, org.opencontainers.image.revision=676d76696b616c0e013ad8a9be1aedd01e4e0204)
+2026-12-07T14:54:40-0600 management-001 podman[42715]: 2026-12-07 14:54:40.746546977 -0600 CST m=+0.022641283 image pull 4e999b30cb1afa7dce13d4342ace7abb44dc0cabf7a9d51b01c1038405438356 docker.io/neilpang/acme.sh:3.1.1
+2026-12-07T14:54:40-0600 management-001 podman[42715]: 2026-12-07 14:54:40.844659955 -0600 CST m=+0.120754255 container init cf638fde959d9edc8df9bbdcf86890187adf261ed67a8c4f49feec258270d345 (image=docker.io/neilpang/acme.sh:3.1.1, name=acme-register, PODMAN_SYSTEMD_UNIT=acme-register.service, org.opencontainers.image.url=https://github.com/acmesh-official/acme.sh, org.opencontainers.image.source=https://github.com/acmesh-official/acme.sh, org.opencontainers.image.version=3.1.1, org.opencontainers.image.created=2025-04-23T18:50:28.513Z, org.opencontainers.image.description=A pure Unix shell script implementing ACME client protocol, org.opencontainers.image.revision=676d76696b616c0e013ad8a9be1aedd01e4e0204, org.opencontainers.image.licenses=GPL-3.0, org.opencontainers.image.title=acme.sh)
+2026-12-07T14:54:40-0600 management-001 podman[42715]: 2026-12-07 14:54:40.850503184 -0600 CST m=+0.126597478 container start cf638fde959d9edc8df9bbdcf86890187adf261ed67a8c4f49feec258270d345 (image=docker.io/neilpang/acme.sh:3.1.1, name=acme-register, org.opencontainers.image.url=https://github.com/acmesh-official/acme.sh, org.opencontainers.image.description=A pure Unix shell script implementing ACME client protocol, org.opencontainers.image.revision=676d76696b616c0e013ad8a9be1aedd01e4e0204, PODMAN_SYSTEMD_UNIT=acme-register.service, org.opencontainers.image.source=https://github.com/acmesh-official/acme.sh, org.opencontainers.image.title=acme.sh, org.opencontainers.image.version=3.1.1, org.opencontainers.image.created=2025-04-23T18:50:28.513Z, org.opencontainers.image.licenses=GPL-3.0)
+2026-12-07T14:54:40-0600 management-001 podman[42715]: 2026-12-07 14:54:40.855685833 -0600 CST m=+0.131780166 container attach cf638fde959d9edc8df9bbdcf86890187adf261ed67a8c4f49feec258270d345 (image=docker.io/neilpang/acme.sh:3.1.1, name=acme-register, org.opencontainers.image.url=https://github.com/acmesh-official/acme.sh, org.opencontainers.image.source=https://github.com/acmesh-official/acme.sh, org.opencontainers.image.title=acme.sh, org.opencontainers.image.created=2025-04-23T18:50:28.513Z, org.opencontainers.image.description=A pure Unix shell script implementing ACME client protocol, org.opencontainers.image.revision=676d76696b616c0e013ad8a9be1aedd01e4e0204, PODMAN_SYSTEMD_UNIT=acme-register.service, org.opencontainers.image.version=3.1.1, org.opencontainers.image.licenses=GPL-3.0)
+2026-12-07T14:54:41-0600 management-001 acme-register[42738]: [Mon Dec  7 20:54:41 UTC 2026] Using CA: https://step-ca:9000/acme/acme/directory
+2026-12-07T14:54:41-0600 management-001 acme-register[42715]: [Mon Dec  7 20:54:41 UTC 2026] Using CA: https://step-ca:9000/acme/acme/directory
+2026-12-07T14:54:41-0600 management-001 acme-register[42738]: [Mon Dec  7 20:54:41 UTC 2026] Standalone mode.
+2026-12-07T14:54:41-0600 management-001 acme-register[42715]: [Mon Dec  7 20:54:41 UTC 2026] Standalone mode.
+2026-12-07T14:54:41-0600 management-001 acme-register[42738]: [Mon Dec  7 20:54:41 UTC 2026] Single domain='demo.openchami.cluster'
+2026-12-07T14:54:41-0600 management-001 acme-register[42715]: [Mon Dec  7 20:54:41 UTC 2026] Single domain='demo.openchami.cluster'
+2026-12-07T14:54:41-0600 management-001 acme-register[42738]: [Mon Dec  7 20:54:41 UTC 2026] Getting webroot for domain='demo.openchami.cluster'
+2026-12-07T14:54:41-0600 management-001 acme-register[42715]: [Mon Dec  7 20:54:41 UTC 2026] Getting webroot for domain='demo.openchami.cluster'
+2026-12-07T14:54:41-0600 management-001 acme-register[42738]: [Mon Dec  7 20:54:41 UTC 2026] Verifying: demo.openchami.cluster
+2026-12-07T14:54:41-0600 management-001 acme-register[42715]: [Mon Dec  7 20:54:41 UTC 2026] Verifying: demo.openchami.cluster
+2026-12-07T14:54:41-0600 management-001 acme-register[42738]: [Mon Dec  7 20:54:41 UTC 2026] Standalone mode server
+2026-12-07T14:54:41-0600 management-001 acme-register[42715]: [Mon Dec  7 20:54:41 UTC 2026] Standalone mode server
+2026-12-07T14:54:43-0600 management-001 acme-register[42738]: [Mon Dec  7 20:54:43 UTC 2026] Success
+2026-12-07T14:54:43-0600 management-001 acme-register[42715]: [Mon Dec  7 20:54:43 UTC 2026] Success
+2026-12-07T14:54:43-0600 management-001 acme-register[42738]: [Mon Dec  7 20:54:43 UTC 2026] Verification finished, beginning signing.
+2026-12-07T14:54:43-0600 management-001 acme-register[42715]: [Mon Dec  7 20:54:43 UTC 2026] Verification finished, beginning signing.
+2026-12-07T14:54:43-0600 management-001 acme-register[42738]: [Mon Dec  7 20:54:43 UTC 2026] Let's finalize the order.
+2026-12-07T14:54:43-0600 management-001 acme-register[42715]: [Mon Dec  7 20:54:43 UTC 2026] Let's finalize the order.
+2026-12-07T14:54:43-0600 management-001 acme-register[42738]: [Mon Dec  7 20:54:43 UTC 2026] Le_OrderFinalize='https://step-ca:9000/acme/acme/order/HTxJMtUnR6fNznmky44dhCZgLlHeRvym/finalize'
+2026-12-07T14:54:43-0600 management-001 acme-register[42715]: [Mon Dec  7 20:54:43 UTC 2026] Le_OrderFinalize='https://step-ca:9000/acme/acme/order/HTxJMtUnR6fNznmky44dhCZgLlHeRvym/finalize'
+2026-12-07T14:54:43-0600 management-001 acme-register[42738]: [Mon Dec  7 20:54:43 UTC 2026] Downloading cert.
+2026-12-07T14:54:43-0600 management-001 acme-register[42715]: [Mon Dec  7 20:54:43 UTC 2026] Downloading cert.
+2026-12-07T14:54:43-0600 management-001 acme-register[42738]: [Mon Dec  7 20:54:43 UTC 2026] Le_LinkCert='https://step-ca:9000/acme/acme/certificate/WvS75HFTUmCOM6XBCAVGPLhwnrt7XuRP'
+2026-12-07T14:54:43-0600 management-001 acme-register[42715]: [Mon Dec  7 20:54:43 UTC 2026] Le_LinkCert='https://step-ca:9000/acme/acme/certificate/WvS75HFTUmCOM6XBCAVGPLhwnrt7XuRP'
+2026-12-07T14:54:44-0600 management-001 acme-register[42738]: [Mon Dec  7 20:54:44 UTC 2026] Cert success.
+2026-12-07T14:54:44-0600 management-001 acme-register[42715]: [Mon Dec  7 20:54:44 UTC 2026] Cert success.
+2026-12-07T14:54:44-0600 management-001 acme-register[42738]: -----BEGIN CERTIFICATE-----
+2026-12-07T14:54:44-0600 management-001 acme-register[42738]: MIICDTCCAbOgAwIBAgIRALUB1H67c9/Mgnk20I7AKPAwCgYIKoZIzj0EAwIwODES
+2026-12-07T14:54:44-0600 management-001 acme-register[42738]: MBAGA1UEChMJT3BlbkNIQU1JMSIwIAYDVQQDExlPcGVuQ0hBTUkgSW50ZXJtZWRp
+2026-12-07T14:54:44-0600 management-001 acme-register[42738]: YXRlIENBMB4XDTI2MTIwNzIwNTM0MVoXDTI2MTIwODIwNTQ0MVowITEfMB0GA1UE
+2026-12-07T14:54:44-0600 management-001 acme-register[42738]: AxMWZGVtby5vcGVuY2hhbWkuY2x1c3RlcjBZMBMGByqGSM49AgEGCCqGSM49AwEH
+2026-12-07T14:54:44-0600 management-001 acme-register[42738]: A0IABPIAnP+AT2zMuTqckRIh0nTdlifVn8tFDiHVrm+xjLTQ+OI8SSLaYFzZyyX0
+2026-12-07T14:54:44-0600 management-001 acme-register[42738]: ow4Tiq7trSieEs8W9xGDXodlQdKjgbQwgbEwDgYDVR0PAQH/BAQDAgeAMB0GA1Ud
+2026-12-07T14:54:44-0600 management-001 acme-register[42738]: JQQWMBQGCCsGAQUFBwMBBggrBgEFBQcDAjAdBgNVHQ4EFgQUCvkizaHwxOFpGgmx
+2026-12-07T14:54:44-0600 management-001 acme-register[42738]: IWbRRPEGsCYwHwYDVR0jBBgwFoAUc6J5RZe0k07xtJPTSKmsfL7Ms3EwIQYDVR0R
+2026-12-07T14:54:44-0600 management-001 acme-register[42738]: BBowGIIWZGVtby5vcGVuY2hhbWkuY2x1c3RlcjAdBgwrBgEEAYKkZMYoQAEEDTAL
+2026-12-07T14:54:44-0600 management-001 acme-register[42738]: AgEGBARhY21lBAAwCgYIKoZIzj0EAwIDSAAwRQIgQ5cgwHR5JAA2/vy97IjC1RKc
+2026-12-07T14:54:44-0600 management-001 acme-register[42738]: X/C0W1Li9GxIk6RxHgECIQDpJtMTFvdAbE79NYpFCo4aCMvJW94PkBpGs2mWEV+p
+2026-12-07T14:54:44-0600 management-001 acme-register[42738]: TQ==
+2026-12-07T14:54:44-0600 management-001 acme-register[42738]: -----END CERTIFICATE-----
+2026-12-07T14:54:44-0600 management-001 acme-register[42715]: -----BEGIN CERTIFICATE-----
+2026-12-07T14:54:44-0600 management-001 acme-register[42715]: MIICDTCCAbOgAwIBAgIRALUB1H67c9/Mgnk20I7AKPAwCgYIKoZIzj0EAwIwODES
+2026-12-07T14:54:44-0600 management-001 acme-register[42715]: MBAGA1UEChMJT3BlbkNIQU1JMSIwIAYDVQQDExlPcGVuQ0hBTUkgSW50ZXJtZWRp
+2026-12-07T14:54:44-0600 management-001 acme-register[42715]: YXRlIENBMB4XDTI2MTIwNzIwNTM0MVoXDTI2MTIwODIwNTQ0MVowITEfMB0GA1UE
+2026-12-07T14:54:44-0600 management-001 acme-register[42715]: AxMWZGVtby5vcGVuY2hhbWkuY2x1c3RlcjBZMBMGByqGSM49AgEGCCqGSM49AwEH
+2026-12-07T14:54:44-0600 management-001 acme-register[42715]: A0IABPIAnP+AT2zMuTqckRIh0nTdlifVn8tFDiHVrm+xjLTQ+OI8SSLaYFzZyyX0
+2026-12-07T14:54:44-0600 management-001 acme-register[42715]: ow4Tiq7trSieEs8W9xGDXodlQdKjgbQwgbEwDgYDVR0PAQH/BAQDAgeAMB0GA1Ud
+2026-12-07T14:54:44-0600 management-001 acme-register[42715]: JQQWMBQGCCsGAQUFBwMBBggrBgEFBQcDAjAdBgNVHQ4EFgQUCvkizaHwxOFpGgmx
+2026-12-07T14:54:44-0600 management-001 acme-register[42715]: IWbRRPEGsCYwHwYDVR0jBBgwFoAUc6J5RZe0k07xtJPTSKmsfL7Ms3EwIQYDVR0R
+2026-12-07T14:54:44-0600 management-001 acme-register[42715]: BBowGIIWZGVtby5vcGVuY2hhbWkuY2x1c3RlcjAdBgwrBgEEAYKkZMYoQAEEDTAL
+2026-12-07T14:54:44-0600 management-001 acme-register[42715]: AgEGBARhY21lBAAwCgYIKoZIzj0EAwIDSAAwRQIgQ5cgwHR5JAA2/vy97IjC1RKc
+2026-12-07T14:54:44-0600 management-001 acme-register[42715]: X/C0W1Li9GxIk6RxHgECIQDpJtMTFvdAbE79NYpFCo4aCMvJW94PkBpGs2mWEV+p
+2026-12-07T14:54:44-0600 management-001 acme-register[42715]: TQ==
+2026-12-07T14:54:44-0600 management-001 acme-register[42715]: -----END CERTIFICATE-----
+2026-12-07T14:54:44-0600 management-001 acme-register[42738]: [Mon Dec  7 20:54:44 UTC 2026] Your cert is in: /acme.sh/demo.openchami.cluster_ecc/demo.openchami.cluster.cer
+2026-12-07T14:54:44-0600 management-001 acme-register[42715]: [Mon Dec  7 20:54:44 UTC 2026] Your cert is in: /acme.sh/demo.openchami.cluster_ecc/demo.openchami.cluster.cer
+2026-12-07T14:54:44-0600 management-001 acme-register[42738]: [Mon Dec  7 20:54:44 UTC 2026] Your cert key is in: /acme.sh/demo.openchami.cluster_ecc/demo.openchami.cluster.key
+2026-12-07T14:54:44-0600 management-001 acme-register[42715]: [Mon Dec  7 20:54:44 UTC 2026] Your cert key is in: /acme.sh/demo.openchami.cluster_ecc/demo.openchami.cluster.key
+2026-12-07T14:54:44-0600 management-001 acme-register[42738]: [Mon Dec  7 20:54:44 UTC 2026] The intermediate CA cert is in: /acme.sh/demo.openchami.cluster_ecc/ca.cer
+2026-12-07T14:54:44-0600 management-001 acme-register[42715]: [Mon Dec  7 20:54:44 UTC 2026] The intermediate CA cert is in: /acme.sh/demo.openchami.cluster_ecc/ca.cer
+2026-12-07T14:54:44-0600 management-001 acme-register[42738]: [Mon Dec  7 20:54:44 UTC 2026] And the full-chain cert is in: /acme.sh/demo.openchami.cluster_ecc/fullchain.cer
+2026-12-07T14:54:44-0600 management-001 acme-register[42715]: [Mon Dec  7 20:54:44 UTC 2026] And the full-chain cert is in: /acme.sh/demo.openchami.cluster_ecc/fullchain.cer
+2026-12-07T14:54:44-0600 management-001 podman[44058]: 2026-12-07 14:54:44.177892188 -0600 CST m=+0.023501783 container died cf638fde959d9edc8df9bbdcf86890187adf261ed67a8c4f49feec258270d345 (image=docker.io/neilpang/acme.sh:3.1.1, name=acme-register, org.opencontainers.image.licenses=GPL-3.0, org.opencontainers.image.title=acme.sh, PODMAN_SYSTEMD_UNIT=acme-register.service, org.opencontainers.image.version=3.1.1, org.opencontainers.image.url=https://github.com/acmesh-official/acme.sh, org.opencontainers.image.revision=676d76696b616c0e013ad8a9be1aedd01e4e0204, org.opencontainers.image.source=https://github.com/acmesh-official/acme.sh, org.opencontainers.image.created=2025-04-23T18:50:28.513Z, org.opencontainers.image.description=A pure Unix shell script implementing ACME client protocol)
+2026-12-07T14:54:44-0600 management-001 podman[44058]: 2026-12-07 14:54:44.27195301 -0600 CST m=+0.117562588 container remove cf638fde959d9edc8df9bbdcf86890187adf261ed67a8c4f49feec258270d345 (image=docker.io/neilpang/acme.sh:3.1.1, name=acme-register, PODMAN_SYSTEMD_UNIT=acme-register.service, org.opencontainers.image.revision=676d76696b616c0e013ad8a9be1aedd01e4e0204, org.opencontainers.image.title=acme.sh, org.opencontainers.image.description=A pure Unix shell script implementing ACME client protocol, org.opencontainers.image.licenses=GPL-3.0, org.opencontainers.image.source=https://github.com/acmesh-official/acme.sh, org.opencontainers.image.created=2025-04-23T18:50:28.513Z, org.opencontainers.image.url=https://github.com/acmesh-official/acme.sh, org.opencontainers.image.version=3.1.1)
+2026-12-07T14:54:44-0600 management-001 systemd[1]: Finished The acme-register container.
