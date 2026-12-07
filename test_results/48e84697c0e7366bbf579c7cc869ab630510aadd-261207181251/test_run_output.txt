@@ -1,0 +1,9 @@
+Cloning into '/vtds/openchami-vtds'...
+Switched to a new branch 'test-run/48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251'
+remote: 
+remote: Create a pull request for 'test-run/48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251' on GitHub by visiting:        
+remote:      https://github.com/Cray-HPE/openchami-vtds/pull/new/test-run/48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251        
+remote: 
+To github.com:Cray-HPE/openchami-vtds.git
+ * [new branch]      test-run/48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251 -> test-run/48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251
+branch 'test-run/48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251' set up to track 'origin/test-run/48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251'.
