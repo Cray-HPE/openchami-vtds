@@ -373,3 +373,8 @@ branch 'test-run/main-261207171906' set up to track 'origin/test-run/main-261207
 To github.com:Cray-HPE/openchami-vtds.git
    58a631c..a29613b  test-run/main-261207171906 -> test-run/main-261207171906
 branch 'test-run/main-261207171906' set up to track 'origin/test-run/main-261207171906'.
+[test-run/main-261207171906 138957d] Test run main-261207171906 REMOVED
+ 9 files changed, 352 insertions(+), 48 deletions(-)
+To github.com:Cray-HPE/openchami-vtds.git
+   a29613b..138957d  test-run/main-261207171906 -> test-run/main-261207171906
+branch 'test-run/main-261207171906' set up to track 'origin/test-run/main-261207171906'.
