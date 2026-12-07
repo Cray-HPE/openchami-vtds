@@ -1,0 +1,150 @@
+Network default destroyed
+
+Network default has been undefined
+
+Network bladenet defined from /tmp/tmpw1lip0ud
+
+Network bladenet started
+
+Network bladenet marked as autostarted
+
+Network compnet defined from /tmp/tmpx9jp6udt
+
+Network compnet started
+
+Network compnet marked as autostarted
+
+Network hwmgtnet defined from /tmp/tmp2bqb16hi
+
+Network hwmgtnet started
+
+Network hwmgtnet marked as autostarted
+
+Network mgmtnet defined from /tmp/tmp3u53frlv
+
+Network mgmtnet started
+
+Network mgmtnet marked as autostarted
+
+
+
+
+
+
+
+
+
+
+
+Domain 'x2000c0s0b0n0' defined from /tmp/tmp_nmgxcm6
+
+Domain 'x2000c0s0b0n1' defined from /tmp/tmpwcxg1qfx
+
+Domain 'x2000c0s0b0n2' defined from /tmp/tmp07t8qcnq
+
+Domain 'x2000c0s0b0n3' defined from /tmp/tmpjlmougnt
+
+'/root/.ssh' -> '/tmp/tmp4s6oub3w/install_files/.ssh'
+'/root/.ssh/id_rsa' -> '/tmp/tmp4s6oub3w/install_files/.ssh/id_rsa'
+'/root/.ssh/id_rsa.pub' -> '/tmp/tmp4s6oub3w/install_files/.ssh/id_rsa.pub'
+'/root/.ssh/authorized_keys' -> '/tmp/tmp4s6oub3w/install_files/.ssh/authorized_keys'
+
+Starting install...
+Retrieving 'vmlinuz'                                        |    0 B  00:00 ... 
+Retrieving 'initrd.img'                                     |    0 B  00:00 ... 
+Allocating 'boot_disk.img'                                  |    0 B  00:00 ... 
+Creating domain...                                          |    0 B  00:00     
+
+Domain is still running. Installation may be in progress.
+Waiting for the installation to complete.
+Domain has shutdown. Continuing.
+Domain creation completed.
+Restarting guest.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+nodes: [<__main__.VirtualNode object at 0x7ff9d02d3ac0>, <__main__.VirtualNode object at 0x7ff9cfbeae60>, <__main__.VirtualNode object at 0x7ff9cfbeb850>, <__main__.VirtualNode object at 0x7ff9cfbeae00>, <__main__.VirtualNode object at 0x7ff9cfbeb940>]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

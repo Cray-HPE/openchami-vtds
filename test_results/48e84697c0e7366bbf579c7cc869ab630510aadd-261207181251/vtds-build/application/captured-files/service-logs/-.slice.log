@@ -1,0 +1,176 @@
+2026-12-07T12:39:18-0600 management-001 systemd[1]: man-db-cache-update.service: Deactivated successfully.
+2026-12-07T12:39:18-0600 management-001 systemd[1]: Finished man-db-cache-update.service.
+2026-12-07T12:39:18-0600 management-001 systemd[1]: run-r3033f97b104f412297d329712004572f.service: Deactivated successfully.
+2026-12-07T12:39:31-0600 management-001 systemd[1]: Reloading.
+2026-12-07T12:39:31-0600 management-001 systemd[1]: Started /usr/bin/systemctl start man-db-cache-update.
+2026-12-07T12:39:31-0600 management-001 systemd[1]: Starting man-db-cache-update.service...
+2026-12-07T12:39:31-0600 management-001 systemd[1]: Reloading.
+2026-12-07T12:39:32-0600 management-001 systemd[1]: Queuing reload/restart jobs for marked units…
+2026-12-07T12:39:33-0600 management-001 systemd[1]: man-db-cache-update.service: Deactivated successfully.
+2026-12-07T12:39:33-0600 management-001 systemd[1]: Finished man-db-cache-update.service.
+2026-12-07T12:39:33-0600 management-001 systemd[1]: run-r2e99dc188ca5412aa641de45ed6fa418.service: Deactivated successfully.
+2026-12-07T12:39:33-0600 management-001 systemd[1]: Reloading.
+2026-12-07T12:39:33-0600 management-001 systemd[1]: Starting Image OCI Registry...
+2026-12-07T12:39:33-0600 management-001 systemd[1]: var-lib-containers-storage-overlay-metacopy\x2dcheck117912369-merged.mount: Deactivated successfully.
+2026-12-07T12:39:34-0600 management-001 systemd[1]: var-lib-containers-storage-overlay-opaque\x2dbug\x2dcheck1302335414-merged.mount: Deactivated successfully.
+2026-12-07T12:39:34-0600 management-001 systemd[1]: var-lib-containers-storage-overlay-compat2769058546-lower\x2dmapped.mount: Deactivated successfully.
+2026-12-07T12:39:35-0600 management-001 systemd[1]: Starting Network Manager Script Dispatcher Service...
+2026-12-07T12:39:35-0600 management-001 systemd[1]: Started Network Manager Script Dispatcher Service.
+2026-12-07T12:39:36-0600 management-001 systemd[1]: Started Image OCI Registry.
+2026-12-07T12:39:36-0600 management-001 systemd[1]: Reloading.
+2026-12-07T12:39:36-0600 management-001 systemd[1]: Starting Generate VersityGW root secrets...
+2026-12-07T12:39:36-0600 management-001 systemd[1]: Finished Generate VersityGW root secrets.
+2026-12-07T12:39:36-0600 management-001 systemd[1]: Starting Versity S3 Storage Gateway...
+2026-12-07T12:39:39-0600 management-001 systemd[1]: Started Versity S3 Storage Gateway.
+2026-12-07T12:39:39-0600 management-001 systemd[1]: Reloading.
+2026-12-07T12:39:39-0600 management-001 systemd[1]: Starting Bootstrap VersityGW IAM users and buckets...
+2026-12-07T12:39:45-0600 management-001 systemd[1]: NetworkManager-dispatcher.service: Deactivated successfully.
+2026-12-07T12:39:48-0600 management-001 systemd[1]: systemd-hostnamed.service: Deactivated successfully.
+2026-12-07T12:40:43-0600 management-001 systemd[1]: Finished Bootstrap VersityGW IAM users and buckets.
+2026-12-07T12:40:50-0600 management-001 systemd[1]: Started /usr/bin/systemctl start man-db-cache-update.
+2026-12-07T12:40:50-0600 management-001 systemd[1]: Starting man-db-cache-update.service...
+2026-12-07T12:40:50-0600 management-001 systemd[1]: man-db-cache-update.service: Deactivated successfully.
+2026-12-07T12:40:50-0600 management-001 systemd[1]: Finished man-db-cache-update.service.
+2026-12-07T12:40:50-0600 management-001 systemd[1]: run-r8553f62b82a14968bd070eaa70e8100e.service: Deactivated successfully.
+2026-12-07T12:40:54-0600 management-001 systemd[1]: Reloading.
+2026-12-07T12:40:54-0600 management-001 systemd[1]: Stopping firewalld - dynamic firewall daemon...
+2026-12-07T12:40:54-0600 management-001 systemd[1]: firewalld.service: Deactivated successfully.
+2026-12-07T12:40:54-0600 management-001 systemd[1]: Stopped firewalld - dynamic firewall daemon.
+2026-12-07T12:40:54-0600 management-001 systemd[1]: Reloading.
+2026-12-07T12:40:55-0600 management-001 systemd[1]: Queuing reload/restart jobs for marked units…
+2026-12-07T12:40:56-0600 management-001 systemd[1]: Reloading.
+2026-12-07T12:40:56-0600 management-001 systemd[1]: Starting OpenCHAMI Volume for ACME Certificates.  For use with step-ca...
+2026-12-07T12:40:56-0600 management-001 systemd[1]: Starting haproxy-certs Volume...
+2026-12-07T12:40:56-0600 management-001 systemd[1]: Starting OpenCHAMI Network for certificate registration...
+2026-12-07T12:40:56-0600 management-001 systemd[1]: Starting OpenCHAMI External Network...
+2026-12-07T12:40:56-0600 management-001 systemd[1]: Starting OpenCHAMI Internal Network...
+2026-12-07T12:40:56-0600 management-001 systemd[1]: Starting OpenCHAMI Private JWT Internal Network...
+2026-12-07T12:40:56-0600 management-001 systemd[1]: Starting postgres-data Volume...
+2026-12-07T12:40:56-0600 management-001 systemd[1]: Starting step-ca-db Volume...
+2026-12-07T12:40:56-0600 management-001 systemd[1]: Starting step-ca-home Volume...
+2026-12-07T12:40:56-0600 management-001 systemd[1]: Starting step-root-ca Volume...
+2026-12-07T12:40:56-0600 management-001 systemd[1]: Finished haproxy-certs Volume.
+2026-12-07T12:40:56-0600 management-001 systemd[1]: Finished OpenCHAMI Network for certificate registration.
+2026-12-07T12:40:56-0600 management-001 systemd[1]: Finished OpenCHAMI External Network.
+2026-12-07T12:40:56-0600 management-001 systemd[1]: Finished OpenCHAMI Volume for ACME Certificates.  For use with step-ca.
+2026-12-07T12:40:56-0600 management-001 systemd[1]: Finished OpenCHAMI Internal Network.
+2026-12-07T12:40:56-0600 management-001 systemd[1]: Finished step-root-ca Volume.
+2026-12-07T12:40:56-0600 management-001 systemd[1]: Finished OpenCHAMI Private JWT Internal Network.
+2026-12-07T12:40:56-0600 management-001 systemd[1]: Starting The tokensmith container...
+2026-12-07T12:40:56-0600 management-001 systemd[1]: Finished step-ca-db Volume.
+2026-12-07T12:40:56-0600 management-001 systemd[1]: Finished postgres-data Volume.
+2026-12-07T12:40:56-0600 management-001 systemd[1]: Starting The postgres container...
+2026-12-07T12:40:56-0600 management-001 systemd[1]: Finished step-ca-home Volume.
+2026-12-07T12:40:56-0600 management-001 systemd[1]: Starting The step-ca container...
+2026-12-07T12:40:59-0600 management-001 systemd[1]: Started /usr/libexec/podman/aardvark-dns --config /run/containers/networks/aardvark-dns -p 53 run.
+2026-12-07T12:40:59-0600 management-001 systemd[1]: Starting Network Manager Script Dispatcher Service...
+2026-12-07T12:40:59-0600 management-001 systemd[1]: Started Network Manager Script Dispatcher Service.
+2026-12-07T12:40:59-0600 management-001 systemd[1]: Started The tokensmith container.
+2026-12-07T12:41:01-0600 management-001 systemd[1]: Started The postgres container.
+2026-12-07T12:41:01-0600 management-001 systemd[1]: Starting The smd-init container...
+2026-12-07T12:41:01-0600 management-001 systemd[1]: Started The step-ca container.
+2026-12-07T12:41:01-0600 management-001 systemd[1]: Starting Extract and trust OpenCHAMI root CA certificate...
+2026-12-07T12:41:05-0600 management-001 systemd[1]: Finished Extract and trust OpenCHAMI root CA certificate.
+2026-12-07T12:41:05-0600 management-001 systemd[1]: Starting The acme-register container...
+2026-12-07T12:41:05-0600 management-001 systemd[1]: run-netns-netns\x2d6356a4ce\x2dd486\x2d7331\x2ddb22\x2d873150f31034.mount: Deactivated successfully.
+2026-12-07T12:41:05-0600 management-001 systemd[1]: var-lib-containers-storage-overlay\x2dcontainers-1d8c73c6b36905b6a1f496304e18aeaa8732e4589f4c2980b0648805bafa66d8-userdata-shm.mount: Deactivated successfully.
+2026-12-07T12:41:05-0600 management-001 systemd[1]: var-lib-containers-storage-overlay-04f065e77a6bcbd3bdb7d6169bda166bf60c4d1cf9c06878da1f8a4c863719ed-merged.mount: Deactivated successfully.
+2026-12-07T12:41:05-0600 management-001 systemd[1]: Finished The smd-init container.
+2026-12-07T12:41:05-0600 management-001 systemd[1]: Starting The smd container...
+2026-12-07T12:41:05-0600 management-001 systemd[1]: Started The smd container.
+2026-12-07T12:41:05-0600 management-001 systemd[1]: Starting The boot-service container...
+2026-12-07T12:41:05-0600 management-001 systemd[1]: Starting The CoreSMD CoreDHCP container...
+2026-12-07T12:41:05-0600 management-001 systemd[1]: Starting The metadata-service container...
+2026-12-07T12:41:09-0600 management-001 systemd[1]: Started The boot-service container.
+2026-12-07T12:41:10-0600 management-001 systemd[1]: Started The metadata-service container.
+2026-12-07T12:41:10-0600 management-001 systemd[1]: Started The CoreSMD CoreDHCP container.
+2026-12-07T12:41:11-0600 management-001 systemd[1]: Starting SETroubleshoot daemon for processing new SELinux denial logs...
+2026-12-07T12:41:11-0600 management-001 systemd[1]: NetworkManager-dispatcher.service: Deactivated successfully.
+2026-12-07T12:41:11-0600 management-001 systemd[1]: Started SETroubleshoot daemon for processing new SELinux denial logs.
+2026-12-07T12:41:11-0600 management-001 systemd[1]: Created slice Slice /system/dbus-:1.1-org.fedoraproject.SetroubleshootPrivileged.
+2026-12-07T12:41:11-0600 management-001 systemd[1]: Started dbus-:1.1-org.fedoraproject.SetroubleshootPrivileged@0.service.
+2026-12-07T12:41:52-0600 management-001 systemd[1]: run-netns-netns\x2d704b2020\x2d8d23\x2d92e7\x2d0de5\x2d20550d3a7521.mount: Deactivated successfully.
+2026-12-07T12:41:52-0600 management-001 systemd[1]: var-lib-containers-storage-overlay\x2dcontainers-193319f87c11534bf459c1fca49155e09a889cbefcecbf268f2dbe07513ba60a-userdata-shm.mount: Deactivated successfully.
+2026-12-07T12:41:52-0600 management-001 systemd[1]: var-lib-containers-storage-overlay-f57e5f5ee701e70bd833fe65abf54fb894c6da4696e36fcb576496b0aa8d3445-merged.mount: Deactivated successfully.
+2026-12-07T12:41:52-0600 management-001 systemd[1]: acme-register.service: Main process exited, code=exited, status=1/FAILURE
+2026-12-07T12:41:52-0600 management-001 systemd[1]: acme-register.service: Killing process 40310 (conmon) with signal SIGKILL.
+2026-12-07T12:41:52-0600 management-001 systemd[1]: acme-register.service: Killing process 42510 (podman) with signal SIGKILL.
+2026-12-07T12:41:52-0600 management-001 systemd[1]: acme-register.service: Failed with result 'exit-code'.
+2026-12-07T12:41:52-0600 management-001 systemd[1]: Failed to start The acme-register container.
+2026-12-07T12:41:52-0600 management-001 systemd[1]: Dependency failed for The acme-deploy container.
+2026-12-07T12:41:52-0600 management-001 systemd[1]: Dependency failed for The haproxy container.
+2026-12-07T12:41:52-0600 management-001 systemd[1]: haproxy.service: Job haproxy.service/start failed with result 'dependency'.
+2026-12-07T12:41:52-0600 management-001 systemd[1]: acme-deploy.service: Job acme-deploy.service/start failed with result 'dependency'.
+2026-12-07T12:41:52-0600 management-001 systemd[1]: acme-register.service: Consumed 5.665s CPU time.
+2026-12-07T12:41:53-0600 management-001 systemd[1]: acme-register.service: Scheduled restart job, restart counter is at 1.
+2026-12-07T12:41:53-0600 management-001 systemd[1]: Stopped The acme-register container.
+2026-12-07T12:41:53-0600 management-001 systemd[1]: acme-register.service: Consumed 5.665s CPU time.
+2026-12-07T12:41:53-0600 management-001 systemd[1]: Starting The acme-register container...
+2026-12-07T12:41:56-0600 management-001 systemd[1]: run-netns-netns\x2dbf6d5a70\x2d4813\x2d7722\x2d6944\x2d7208dcafb48d.mount: Deactivated successfully.
+2026-12-07T12:41:56-0600 management-001 systemd[1]: var-lib-containers-storage-overlay\x2dcontainers-9f11fa019928ce2f83fc23b473862c64079cae10fcfd454d6e3882e3dd0f8bef-userdata-shm.mount: Deactivated successfully.
+2026-12-07T12:41:56-0600 management-001 systemd[1]: var-lib-containers-storage-overlay-489f86abfb2409830740de322b423de5320c14076fe670ebf85f6033526461e1-merged.mount: Deactivated successfully.
+2026-12-07T12:41:56-0600 management-001 systemd[1]: Finished The acme-register container.
+2026-12-07T12:41:56-0600 management-001 systemd[1]: Starting The acme-deploy container...
+2026-12-07T12:41:57-0600 management-001 systemd[1]: Finished The acme-deploy container.
+2026-12-07T12:41:57-0600 management-001 systemd[1]: Starting The haproxy container...
+2026-12-07T12:41:57-0600 management-001 systemd[1]: run-netns-netns\x2d42587fb0\x2d3d30\x2d3f03\x2d8278\x2d5cf9e3ad0622.mount: Deactivated successfully.
+2026-12-07T12:41:57-0600 management-001 systemd[1]: var-lib-containers-storage-overlay-1078e82abc9a8c55e8967d3a2592510bd9df57a86c82cdef50cd74e423d15eaf-merged.mount: Deactivated successfully.
+2026-12-07T12:41:57-0600 management-001 systemd[1]: var-lib-containers-storage-overlay\x2dcontainers-49f64e10ef1e9524cd633ed2edf781082277b33b4dbc578544fa89ee53313df2-userdata-shm.mount: Deactivated successfully.
+2026-12-07T12:42:01-0600 management-001 systemd[1]: Starting Network Manager Script Dispatcher Service...
+2026-12-07T12:42:01-0600 management-001 systemd[1]: Started Network Manager Script Dispatcher Service.
+2026-12-07T12:42:01-0600 management-001 systemd[1]: Started The haproxy container.
+2026-12-07T12:42:01-0600 management-001 systemd[1]: Starting The CoreSMD CoreDNS container...
+2026-12-07T12:42:01-0600 management-001 systemd[1]: Started The CoreSMD CoreDNS container.
+2026-12-07T12:42:01-0600 management-001 systemd[1]: Reached target Group of OpenCHAMI-related services.
+2026-12-07T12:42:01-0600 management-001 systemd[1]: dbus-:1.1-org.fedoraproject.SetroubleshootPrivileged@0.service: Deactivated successfully.
+2026-12-07T12:42:01-0600 management-001 systemd[1]: dbus-:1.1-org.fedoraproject.SetroubleshootPrivileged@0.service: Consumed 1.173s CPU time.
+2026-12-07T12:42:01-0600 management-001 systemd[1]: setroubleshootd.service: Deactivated successfully.
+2026-12-07T12:42:01-0600 management-001 systemd[1]: setroubleshootd.service: Consumed 3.887s CPU time.
+2026-12-07T12:42:01-0600 management-001 systemd[1]: Starting Hostname Service...
+2026-12-07T12:42:01-0600 management-001 systemd[1]: Started Hostname Service.
+2026-12-07T12:42:11-0600 management-001 systemd[1]: NetworkManager-dispatcher.service: Deactivated successfully.
+2026-12-07T12:42:32-0600 management-001 systemd[1]: systemd-hostnamed.service: Deactivated successfully.
+2026-12-07T12:46:00-0600 management-001 systemd[1]: packagekit.service: Deactivated successfully.
+2026-12-07T12:49:16-0600 management-001 systemd[1]: Starting SETroubleshoot daemon for processing new SELinux denial logs...
+2026-12-07T12:49:16-0600 management-001 systemd[1]: Started SETroubleshoot daemon for processing new SELinux denial logs.
+2026-12-07T12:49:17-0600 management-001 systemd[1]: Started dbus-:1.1-org.fedoraproject.SetroubleshootPrivileged@1.service.
+2026-12-07T12:49:28-0600 management-001 systemd[1]: dbus-:1.1-org.fedoraproject.SetroubleshootPrivileged@1.service: Deactivated successfully.
+2026-12-07T12:49:28-0600 management-001 systemd[1]: dbus-:1.1-org.fedoraproject.SetroubleshootPrivileged@1.service: Consumed 1.045s CPU time.
+2026-12-07T12:49:28-0600 management-001 systemd[1]: setroubleshootd.service: Deactivated successfully.
+2026-12-07T12:50:20-0600 management-001 systemd[1]: Starting SETroubleshoot daemon for processing new SELinux denial logs...
+2026-12-07T12:50:20-0600 management-001 systemd[1]: Started SETroubleshoot daemon for processing new SELinux denial logs.
+2026-12-07T12:50:20-0600 management-001 systemd[1]: Started dbus-:1.1-org.fedoraproject.SetroubleshootPrivileged@2.service.
+2026-12-07T12:50:32-0600 management-001 systemd[1]: dbus-:1.1-org.fedoraproject.SetroubleshootPrivileged@2.service: Deactivated successfully.
+2026-12-07T12:50:32-0600 management-001 systemd[1]: dbus-:1.1-org.fedoraproject.SetroubleshootPrivileged@2.service: Consumed 1.133s CPU time.
+2026-12-07T12:50:32-0600 management-001 systemd[1]: setroubleshootd.service: Deactivated successfully.
+2026-12-07T12:51:06-0600 management-001 systemd[1]: Starting Cleanup of Temporary Directories...
+2026-12-07T12:51:06-0600 management-001 systemd[1]: systemd-tmpfiles-clean.service: Deactivated successfully.
+2026-12-07T12:51:06-0600 management-001 systemd[1]: Finished Cleanup of Temporary Directories.
+2026-12-07T12:51:06-0600 management-001 systemd[1]: run-credentials-systemd\x2dtmpfiles\x2dclean.service.mount: Deactivated successfully.
+2026-12-07T12:52:11-0600 management-001 systemd[1]: Starting dnf makecache...
+2026-12-07T12:52:14-0600 management-001 systemd[1]: dnf-makecache.service: Deactivated successfully.
+2026-12-07T12:52:14-0600 management-001 systemd[1]: Finished dnf makecache.
+2026-12-07T12:52:14-0600 management-001 systemd[1]: dnf-makecache.service: Consumed 1.700s CPU time.
+2026-12-07T12:53:21-0600 management-001 systemd[1]: Starting SETroubleshoot daemon for processing new SELinux denial logs...
+2026-12-07T12:53:22-0600 management-001 systemd[1]: Started SETroubleshoot daemon for processing new SELinux denial logs.
+2026-12-07T12:53:22-0600 management-001 systemd[1]: Started dbus-:1.1-org.fedoraproject.SetroubleshootPrivileged@3.service.
+2026-12-07T12:53:34-0600 management-001 systemd[1]: dbus-:1.1-org.fedoraproject.SetroubleshootPrivileged@3.service: Deactivated successfully.
+2026-12-07T12:53:34-0600 management-001 systemd[1]: dbus-:1.1-org.fedoraproject.SetroubleshootPrivileged@3.service: Consumed 1.093s CPU time.
+2026-12-07T12:53:34-0600 management-001 systemd[1]: setroubleshootd.service: Deactivated successfully.
+2026-12-07T12:57:04-0600 management-001 systemd[1]: Starting SETroubleshoot daemon for processing new SELinux denial logs...
+2026-12-07T12:57:04-0600 management-001 systemd[1]: Started SETroubleshoot daemon for processing new SELinux denial logs.
+2026-12-07T12:57:05-0600 management-001 systemd[1]: Started dbus-:1.1-org.fedoraproject.SetroubleshootPrivileged@4.service.
+2026-12-07T12:57:16-0600 management-001 systemd[1]: dbus-:1.1-org.fedoraproject.SetroubleshootPrivileged@4.service: Deactivated successfully.
+2026-12-07T12:57:16-0600 management-001 systemd[1]: dbus-:1.1-org.fedoraproject.SetroubleshootPrivileged@4.service: Consumed 1.111s CPU time.
+2026-12-07T12:57:16-0600 management-001 systemd[1]: setroubleshootd.service: Deactivated successfully.
+2026-12-07T12:58:48-0600 management-001 systemd[1]: Starting Hostname Service...
+2026-12-07T12:58:48-0600 management-001 systemd[1]: Started Hostname Service.
+2026-12-07T12:58:49-0600 management-001 systemd[1]: Starting Network Manager Script Dispatcher Service...
+2026-12-07T12:58:49-0600 management-001 systemd[1]: Started Network Manager Script Dispatcher Service.
+2026-12-07T12:59:00-0600 management-001 systemd[1]: NetworkManager-dispatcher.service: Deactivated successfully.
+2026-12-07T12:59:31-0600 management-001 systemd[1]: systemd-hostnamed.service: Deactivated successfully.
+2026-12-07T13:00:34-0600 management-001 systemd[1]: Starting Hostname Service...
+2026-12-07T13:00:34-0600 management-001 systemd[1]: Started Hostname Service.
+2026-12-07T13:01:25-0600 management-001 systemd[1]: Starting SSSD Kerberos Cache Manager...
+2026-12-07T13:01:25-0600 management-001 systemd[1]: Started SSSD Kerberos Cache Manager.
+2026-12-07T13:02:58-0600 management-001 systemd[1]: systemd-hostnamed.service: Deactivated successfully.
