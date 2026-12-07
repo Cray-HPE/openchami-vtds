@@ -31,4 +31,5 @@ jobs:
         run: |
           gcloud compute ssh testbuilder@openchami-tester-001 \
             --project=hpe-openchami-tester --zone=us-central1-a \
+            --tunnel-through-iap \
             --command="OPENCHAMI_VERSION=$(printf '%q' "$OPENCHAMI_VERSION") /usr/bin/bash start_test.sh & disown"
