@@ -89,3 +89,4 @@ INFO: TESTING: skipping test case 'always-fail' because it is disabled
 INFO: TESTING: skipping test case 'always-pass' because it is disabled
 INFO: TESTING: skipping test case 'always-time-out' because it is disabled
 
+running terragrunt 'destroy'[remove] in '/vtds/openchami-vtds/test_results/5e4148aa1b330a03b7a7ef66904494a47296c50d-261207202727/vtds-build/provider/terragrunt' ............................................................
