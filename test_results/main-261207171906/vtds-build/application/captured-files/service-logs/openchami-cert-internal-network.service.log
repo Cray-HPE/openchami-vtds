@@ -1,0 +1,4 @@
+2026-12-07T11:45:26-0600 management-001 systemd[1]: Starting OpenCHAMI Network for certificate registration...
+2026-12-07T11:45:26-0600 management-001 podman[38438]: 2026-12-07 11:45:26.664308029 -0600 CST m=+0.063211386 network create c70d4d9db1879f658f76c3c25bbac60cc840baae8683d986ed2ece07a59b47bb (name=openchami-cert-internal, type=bridge)
+2026-12-07T11:45:26-0600 management-001 openchami-cert-internal-network[38438]: openchami-cert-internal
+2026-12-07T11:45:26-0600 management-001 systemd[1]: Finished OpenCHAMI Network for certificate registration.

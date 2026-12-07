@@ -1,0 +1,71 @@
+2026-12-07T11:45:30-0600 management-001 systemd[1]: Starting The smd-init container...
+2026-12-07T11:45:30-0600 management-001 smd-init[39080]: Trying to pull ghcr.io/openchami/smd:v2.20.5...
+2026-12-07T11:45:31-0600 management-001 smd-init[39080]: Getting image source signatures
+2026-12-07T11:45:31-0600 management-001 smd-init[39080]: Copying blob sha256:69cbafd2417beabac977b93b762ced6d91482e770ba640a933ea14460ca3cfea
+2026-12-07T11:45:31-0600 management-001 smd-init[39080]: Copying blob sha256:c920184a3208a11beb96ab725a3f579c97b6670e756d42239be18cc1f2067936
+2026-12-07T11:45:31-0600 management-001 smd-init[39080]: Copying blob sha256:f1dc41da0ac611cbf0b86223f235587e9abf611b38c4d4db259d14b22b8aef4d
+2026-12-07T11:45:31-0600 management-001 smd-init[39080]: Copying blob sha256:a66283bef8341905e19407212d297ba0eb9a8b0e1bd6024553e9edf6e4ef8d31
+2026-12-07T11:45:31-0600 management-001 smd-init[39080]: Copying blob sha256:2e3139e176fef5f47a5f45cb28fb3931e165fcaab0364e71a4f7fc14391015fc
+2026-12-07T11:45:31-0600 management-001 smd-init[39080]: Copying blob sha256:9201e51fe8c1f99c6602ba89bc6cbd3895501936ba9f62f705bb8f150d9bbace
+2026-12-07T11:45:31-0600 management-001 smd-init[39080]: Copying blob sha256:7fc117d2446a628f3eab29a612c75c113df1fd9f39279cad69a487cd14f8e2c4
+2026-12-07T11:45:31-0600 management-001 smd-init[39080]: Copying blob sha256:8d99fd8fea9c370971ba3ab2ab453586d6a437c40211fea16fdb1445d876e907
+2026-12-07T11:45:31-0600 management-001 smd-init[39080]: Copying blob sha256:8900cb4f88ab276e15fc0e15dd8b60fe70c7109f42c302854bd252ca1f5e2d6a
+2026-12-07T11:45:31-0600 management-001 smd-init[39080]: Copying blob sha256:cdea145aa11554331de7d95b1834fd4f2a784fa573086475ff0d7c86d3abd020
+2026-12-07T11:45:31-0600 management-001 smd-init[39080]: Copying blob sha256:0c4879754e3b6089ae418fbe867698713a67cc9e7393c8e2a06f7e9d99c9084d
+2026-12-07T11:45:32-0600 management-001 smd-init[39080]: Copying blob sha256:67345fc70dd65eb55b05cf36bd55c43f4353ae7d60a2c86136cf5b81458efa2c
+2026-12-07T11:45:32-0600 management-001 smd-init[39080]: Copying blob sha256:411ebb5612a32f5d6416a16b9a1d4cf8ab86027b13244b8d1e227e9a4df2a5a1
+2026-12-07T11:45:32-0600 management-001 smd-init[39080]: Copying blob sha256:0f2a6fd977c5373a7ff94e39bd7d6245cb675331128982edf4a0d0a1ecd264b9
+2026-12-07T11:45:32-0600 management-001 smd-init[39080]: Copying blob sha256:8243166bcdf03c2a7d29120f63579ea8e44f76a5bb58a79044a7c4ed1ebb8e26
+2026-12-07T11:45:32-0600 management-001 smd-init[39080]: Copying blob sha256:69a4c73588eaeb290d2cf68f5dc101e7aecca1f093b9f8abe0958349c4c60f12
+2026-12-07T11:45:32-0600 management-001 smd-init[39080]: Copying blob sha256:4887bf463d16482c0a409623fd0c151e1fdebf9d20bff8b40b55fdad9f1134ee
+2026-12-07T11:45:32-0600 management-001 smd-init[39080]: Copying blob sha256:3397f1510b6b99c23ee173507916555e76cd31d3b53b13d5c23596ab225d7d61
+2026-12-07T11:45:34-0600 management-001 smd-init[39080]: Copying config sha256:d160f3331dab62087ab06cccc54414bbef09fd657bd86e3d84ee7b1cc2dea77a
+2026-12-07T11:45:34-0600 management-001 smd-init[39080]: Writing manifest to image destination
+2026-12-07T11:45:34-0600 management-001 podman[39080]: 2026-12-07 11:45:34.5912974 -0600 CST m=+3.739644942 image pull d160f3331dab62087ab06cccc54414bbef09fd657bd86e3d84ee7b1cc2dea77a ghcr.io/openchami/smd:v2.20.5
+2026-12-07T11:45:34-0600 management-001 podman[39080]: 2026-12-07 11:45:34.610547446 -0600 CST m=+3.758894971 container create 2f3dfccf3b1d431b7a1a5b70bed61eae084d41a8ce6ce86ce13e87b62aad87d4 (image=ghcr.io/openchami/smd:v2.20.5, name=smd-init, org.opencontainers.image.vendor=Chainguard, org.opencontainers.image.authors=Chainguard Team https://www.chainguard.dev/, dev.chainguard.image.title=wolfi-base, org.opencontainers.image.title=smd, org.opencontainers.image.url=https://images.chainguard.dev/directory/image/wolfi-base/overview, org.opencontainers.image.version=2.20.5, org.opencontainers.image.created=2026-08-05T19:44:27Z, org.opencontainers.image.revision=b72ba921f3d48c051d17a4e0907bcc08e1da14a0, PODMAN_SYSTEMD_UNIT=smd-init.service, org.opencontainers.image.source=https://github.com/chainguard-images/images/tree/main/images/wolfi-base, dev.chainguard.package.main=)
+2026-12-07T11:45:34-0600 management-001 podman[39080]: 2026-12-07 11:45:34.69846946 -0600 CST m=+3.846816986 container init 2f3dfccf3b1d431b7a1a5b70bed61eae084d41a8ce6ce86ce13e87b62aad87d4 (image=ghcr.io/openchami/smd:v2.20.5, name=smd-init, org.opencontainers.image.created=2026-08-05T19:44:27Z, org.opencontainers.image.source=https://github.com/chainguard-images/images/tree/main/images/wolfi-base, org.opencontainers.image.url=https://images.chainguard.dev/directory/image/wolfi-base/overview, org.opencontainers.image.authors=Chainguard Team https://www.chainguard.dev/, org.opencontainers.image.version=2.20.5, dev.chainguard.image.title=wolfi-base, org.opencontainers.image.title=smd, org.opencontainers.image.revision=b72ba921f3d48c051d17a4e0907bcc08e1da14a0, PODMAN_SYSTEMD_UNIT=smd-init.service, dev.chainguard.package.main=, org.opencontainers.image.vendor=Chainguard)
+2026-12-07T11:45:34-0600 management-001 podman[39080]: 2026-12-07 11:45:34.704095928 -0600 CST m=+3.852443453 container start 2f3dfccf3b1d431b7a1a5b70bed61eae084d41a8ce6ce86ce13e87b62aad87d4 (image=ghcr.io/openchami/smd:v2.20.5, name=smd-init, dev.chainguard.image.title=wolfi-base, org.opencontainers.image.title=smd, org.opencontainers.image.revision=b72ba921f3d48c051d17a4e0907bcc08e1da14a0, PODMAN_SYSTEMD_UNIT=smd-init.service, dev.chainguard.package.main=, org.opencontainers.image.url=https://images.chainguard.dev/directory/image/wolfi-base/overview, org.opencontainers.image.vendor=Chainguard, org.opencontainers.image.authors=Chainguard Team https://www.chainguard.dev/, org.opencontainers.image.created=2026-08-05T19:44:27Z, org.opencontainers.image.source=https://github.com/chainguard-images/images/tree/main/images/wolfi-base, org.opencontainers.image.version=2.20.5)
+2026-12-07T11:45:34-0600 management-001 podman[39080]: 2026-12-07 11:45:34.708943573 -0600 CST m=+3.857291099 container attach 2f3dfccf3b1d431b7a1a5b70bed61eae084d41a8ce6ce86ce13e87b62aad87d4 (image=ghcr.io/openchami/smd:v2.20.5, name=smd-init, org.opencontainers.image.created=2026-08-05T19:44:27Z, org.opencontainers.image.title=smd, org.opencontainers.image.url=https://images.chainguard.dev/directory/image/wolfi-base/overview, org.opencontainers.image.authors=Chainguard Team https://www.chainguard.dev/, org.opencontainers.image.version=2.20.5, dev.chainguard.image.title=wolfi-base, org.opencontainers.image.revision=b72ba921f3d48c051d17a4e0907bcc08e1da14a0, PODMAN_SYSTEMD_UNIT=smd-init.service, org.opencontainers.image.source=https://github.com/chainguard-images/images/tree/main/images/wolfi-base, dev.chainguard.package.main=, org.opencontainers.image.vendor=Chainguard)
+2026-12-07T11:45:34-0600 management-001 smd-init[39619]: Version: 2.20.5
+2026-12-07T11:45:34-0600 management-001 smd-init[39619]: Git Commit: b72ba921f3d48c051d17a4e0907bcc08e1da14a0
+2026-12-07T11:45:34-0600 management-001 smd-init[39080]: Version: 2.20.5
+2026-12-07T11:45:34-0600 management-001 smd-init[39080]: Git Commit: b72ba921f3d48c051d17a4e0907bcc08e1da14a0
+2026-12-07T11:45:34-0600 management-001 smd-init[39080]: Build Time: 1785959067
+2026-12-07T11:45:34-0600 management-001 smd-init[39080]: Git Branch: HEAD
+2026-12-07T11:45:34-0600 management-001 smd-init[39080]: Git Tag: v2.20.5
+2026-12-07T11:45:34-0600 management-001 smd-init[39080]: Git State: clean
+2026-12-07T11:45:34-0600 management-001 smd-init[39080]: Build Host: runnervmvrwv9
+2026-12-07T11:45:34-0600 management-001 smd-init[39080]: Go Version: go1.26.5
+2026-12-07T11:45:34-0600 management-001 smd-init[39080]: Build User: runner
+2026-12-07T11:45:34-0600 management-001 smd-init[39080]: 2026/12/07 17:45:34.711120 main.go:179: smd-init: Starting...
+2026-12-07T11:45:34-0600 management-001 smd-init[39080]: 2026/12/07 17:45:34.711246 main.go:180: smd-init: Version: 1, SchemaVersion: 21, Steps: 23, Desired Step: 23
+2026-12-07T11:45:34-0600 management-001 smd-init[39619]: Build Time: 1785959067
+2026-12-07T11:45:34-0600 management-001 smd-init[39619]: Git Branch: HEAD
+2026-12-07T11:45:34-0600 management-001 smd-init[39619]: Git Tag: v2.20.5
+2026-12-07T11:45:34-0600 management-001 smd-init[39619]: Git State: clean
+2026-12-07T11:45:34-0600 management-001 smd-init[39619]: Build Host: runnervmvrwv9
+2026-12-07T11:45:34-0600 management-001 smd-init[39619]: Go Version: go1.26.5
+2026-12-07T11:45:34-0600 management-001 smd-init[39619]: Build User: runner
+2026-12-07T11:45:34-0600 management-001 smd-init[39619]: 2026/12/07 17:45:34.711120 main.go:179: smd-init: Starting...
+2026-12-07T11:45:34-0600 management-001 smd-init[39619]: 2026/12/07 17:45:34.711246 main.go:180: smd-init: Version: 1, SchemaVersion: 21, Steps: 23, Desired Step: 23
+2026-12-07T11:45:34-0600 management-001 smd-init[39619]: 2026/12/07 17:45:34.717320 main.go:210: Connected to postgres successfully
+2026-12-07T11:45:34-0600 management-001 smd-init[39080]: 2026/12/07 17:45:34.717320 main.go:210: Connected to postgres successfully
+2026-12-07T11:45:34-0600 management-001 smd-init[39619]: 2026/12/07 17:45:34.730081 main.go:217: Creating postgres driver succeeded
+2026-12-07T11:45:34-0600 management-001 smd-init[39080]: 2026/12/07 17:45:34.730081 main.go:217: Creating postgres driver succeeded
+2026-12-07T11:45:34-0600 management-001 smd-init[39619]: 2026/12/07 17:45:34.730727 main.go:232: Creating migration succeeded
+2026-12-07T11:45:34-0600 management-001 smd-init[39080]: 2026/12/07 17:45:34.730727 main.go:232: Creating migration succeeded
+2026-12-07T11:45:34-0600 management-001 smd-init[39619]: 2026/12/07 17:45:34.731028 main.go:255: Migration: Version: No version (0) yet
+2026-12-07T11:45:34-0600 management-001 smd-init[39619]: 2026/12/07 17:45:34.731064 main.go:275: Migration: Initial install, call Up()...
+2026-12-07T11:45:34-0600 management-001 smd-init[39080]: 2026/12/07 17:45:34.731028 main.go:255: Migration: Version: No version (0) yet
+2026-12-07T11:45:34-0600 management-001 smd-init[39080]: 2026/12/07 17:45:34.731064 main.go:275: Migration: Initial install, call Up()...
+2026-12-07T11:45:35-0600 management-001 smd-init[39619]: 2026/12/07 17:45:35.149612 main.go:283: Migration: Up() succeeded!
+2026-12-07T11:45:35-0600 management-001 smd-init[39619]: 2026/12/07 17:45:35.149682 main.go:311: Migration: Running full vacuum to reclaim space...
+2026-12-07T11:45:35-0600 management-001 smd-init[39080]: 2026/12/07 17:45:35.149612 main.go:283: Migration: Up() succeeded!
+2026-12-07T11:45:35-0600 management-001 smd-init[39080]: 2026/12/07 17:45:35.149682 main.go:311: Migration: Running full vacuum to reclaim space...
+2026-12-07T11:45:35-0600 management-001 smd-init[39619]: 2026/12/07 17:45:35.182354 main.go:318: Migration: Full vacuum completed successfully
+2026-12-07T11:45:35-0600 management-001 smd-init[39080]: 2026/12/07 17:45:35.182354 main.go:318: Migration: Full vacuum completed successfully
+2026-12-07T11:45:35-0600 management-001 smd-init[39619]: 2026/12/07 17:45:35.183017 main.go:331: Migration: At step version 23, dirty: false
+2026-12-07T11:45:35-0600 management-001 smd-init[39080]: 2026/12/07 17:45:35.183017 main.go:331: Migration: At step version 23, dirty: false
+2026-12-07T11:45:35-0600 management-001 podman[39080]: 2026-12-07 11:45:35.184778638 -0600 CST m=+4.333126161 container died 2f3dfccf3b1d431b7a1a5b70bed61eae084d41a8ce6ce86ce13e87b62aad87d4 (image=ghcr.io/openchami/smd:v2.20.5, name=smd-init, dev.chainguard.image.title=wolfi-base, org.opencontainers.image.title=smd, org.opencontainers.image.revision=b72ba921f3d48c051d17a4e0907bcc08e1da14a0, org.opencontainers.image.source=https://github.com/chainguard-images/images/tree/main/images/wolfi-base, org.opencontainers.image.vendor=Chainguard, PODMAN_SYSTEMD_UNIT=smd-init.service, dev.chainguard.package.main=, org.opencontainers.image.url=https://images.chainguard.dev/directory/image/wolfi-base/overview, org.opencontainers.image.authors=Chainguard Team https://www.chainguard.dev/, org.opencontainers.image.version=2.20.5, org.opencontainers.image.created=2026-08-05T19:44:27Z)
+2026-12-07T11:45:35-0600 management-001 podman[39080]: 2026-12-07 11:45:35.258310759 -0600 CST m=+4.406658282 container remove 2f3dfccf3b1d431b7a1a5b70bed61eae084d41a8ce6ce86ce13e87b62aad87d4 (image=ghcr.io/openchami/smd:v2.20.5, name=smd-init, org.opencontainers.image.authors=Chainguard Team https://www.chainguard.dev/, org.opencontainers.image.created=2026-08-05T19:44:27Z, org.opencontainers.image.vendor=Chainguard, dev.chainguard.image.title=wolfi-base, org.opencontainers.image.url=https://images.chainguard.dev/directory/image/wolfi-base/overview, dev.chainguard.package.main=, org.opencontainers.image.title=smd, org.opencontainers.image.version=2.20.5, org.opencontainers.image.revision=b72ba921f3d48c051d17a4e0907bcc08e1da14a0, org.opencontainers.image.source=https://github.com/chainguard-images/images/tree/main/images/wolfi-base, PODMAN_SYSTEMD_UNIT=smd-init.service)
+2026-12-07T11:45:35-0600 management-001 systemd[1]: Finished The smd-init container.

@@ -1,0 +1,4 @@
+2026-12-07T11:45:26-0600 management-001 systemd[1]: Starting step-root-ca Volume...
+2026-12-07T11:45:26-0600 management-001 podman[38467]: 2026-12-07 11:45:26.72181696 -0600 CST m=+0.068362429 volume create step-root-ca
+2026-12-07T11:45:26-0600 management-001 step-root-ca-volume[38467]: step-root-ca
+2026-12-07T11:45:26-0600 management-001 systemd[1]: Finished step-root-ca Volume.

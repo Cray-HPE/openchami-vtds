@@ -1,0 +1,4 @@
+2026-12-07T11:45:26-0600 management-001 systemd[1]: Starting OpenCHAMI External Network...
+2026-12-07T11:45:26-0600 management-001 podman[38439]: 2026-12-07 11:45:26.701460939 -0600 CST m=+0.051783768 network create 52689132cd371021e78c30c59c8716af01eeebfd6ddac9e337afbcddb0b4da55 (name=openchami-external, type=bridge)
+2026-12-07T11:45:26-0600 management-001 openchami-external-network[38439]: openchami-external
+2026-12-07T11:45:26-0600 management-001 systemd[1]: Finished OpenCHAMI External Network.

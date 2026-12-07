@@ -1,0 +1,86 @@
+2026-12-07T11:45:26-0600 management-001 systemd[1]: Starting The postgres container...
+2026-12-07T11:45:26-0600 management-001 postgres[38537]: Trying to pull docker.io/library/postgres:11.5-alpine...
+2026-12-07T11:45:26-0600 management-001 postgres[38537]: Pulling image //postgres:11.5-alpine inside systemd: setting pull timeout to 5m0s
+2026-12-07T11:45:27-0600 management-001 postgres[38537]: Getting image source signatures
+2026-12-07T11:45:27-0600 management-001 postgres[38537]: Copying blob sha256:f0455ae649e1df78150ff0008f28955d54ef9f517dfc81585ac39782622f86e7
+2026-12-07T11:45:27-0600 management-001 postgres[38537]: Copying blob sha256:66ddea140797e8e48dae29e9da5a02b5d5195ebd73c51f38e07d3ead76b85b1b
+2026-12-07T11:45:27-0600 management-001 postgres[38537]: Copying blob sha256:89d9c30c1d48bac627e5c6cb0d1ed1eec28e7dbdfbcc04712e4c79c0f83faf17
+2026-12-07T11:45:27-0600 management-001 postgres[38537]: Copying blob sha256:648405a33fb359b76ba0d7e92b49f7645ee3d815517e9f8a5e613699804f36da
+2026-12-07T11:45:27-0600 management-001 postgres[38537]: Copying blob sha256:977cf4e465c190a6a927cb72015e4dd220ef24b295e54a2604c4a6264d77923e
+2026-12-07T11:45:27-0600 management-001 postgres[38537]: Copying blob sha256:d2b1be7aec3a472c57942e3116f2de290d7a1600b0a0e46d67c8fa3b2d166275
+2026-12-07T11:45:27-0600 management-001 postgres[38537]: Copying blob sha256:7aa0c1a0773f4c04168bcf5149617781d19b08ecd3bfcb2bb92b18c313d8e53f
+2026-12-07T11:45:27-0600 management-001 postgres[38537]: Copying blob sha256:0f15824644083610a040074c053c2ddff496bcd2bf2ecb6eca5a7e1a3a906dd6
+2026-12-07T11:45:27-0600 management-001 postgres[38537]: Copying blob sha256:131f5d9dc187e4517981a7fa28489cc6ef52f39249fc3f1347a218ba56923477
+2026-12-07T11:45:30-0600 management-001 postgres[38537]: Copying config sha256:da01ecfbabe1a18e5dcd16a554ad993d45154927afadbf35365f4f600133d229
+2026-12-07T11:45:30-0600 management-001 postgres[38537]: Writing manifest to image destination
+2026-12-07T11:45:30-0600 management-001 podman[38537]: 2026-12-07 11:45:30.693756042 -0600 CST m=+3.927774162 image pull da01ecfbabe1a18e5dcd16a554ad993d45154927afadbf35365f4f600133d229 docker.io/library/postgres:11.5-alpine
+2026-12-07T11:45:30-0600 management-001 podman[38537]: 2026-12-07 11:45:30.713053815 -0600 CST m=+3.947071919 container create bb9a3bcf71ebf0bc9e5a29bf5461cea7f5ca35f25b411db5345d9251d69625ed (image=docker.io/library/postgres:11.5-alpine, name=postgres, PODMAN_SYSTEMD_UNIT=postgres.service)
+2026-12-07T11:45:30-0600 management-001 podman[38537]: 2026-12-07 11:45:30.828455281 -0600 CST m=+4.062473385 container init bb9a3bcf71ebf0bc9e5a29bf5461cea7f5ca35f25b411db5345d9251d69625ed (image=docker.io/library/postgres:11.5-alpine, name=postgres, PODMAN_SYSTEMD_UNIT=postgres.service)
+2026-12-07T11:45:30-0600 management-001 podman[38537]: 2026-12-07 11:45:30.833852472 -0600 CST m=+4.067870583 container start bb9a3bcf71ebf0bc9e5a29bf5461cea7f5ca35f25b411db5345d9251d69625ed (image=docker.io/library/postgres:11.5-alpine, name=postgres, PODMAN_SYSTEMD_UNIT=postgres.service)
+2026-12-07T11:45:30-0600 management-001 systemd[1]: Started The postgres container.
+2026-12-07T11:45:30-0600 management-001 postgres[38537]: bb9a3bcf71ebf0bc9e5a29bf5461cea7f5ca35f25b411db5345d9251d69625ed
+2026-12-07T11:45:30-0600 management-001 postgres[39076]: The files belonging to this database system will be owned by user "postgres".
+2026-12-07T11:45:30-0600 management-001 postgres[39076]: This user must also own the server process.
+2026-12-07T11:45:30-0600 management-001 postgres[39076]: 
+2026-12-07T11:45:30-0600 management-001 postgres[39076]: The database cluster will be initialized with locale "en_US.utf8".
+2026-12-07T11:45:30-0600 management-001 postgres[39076]: The default database encoding has accordingly been set to "UTF8".
+2026-12-07T11:45:30-0600 management-001 postgres[39076]: The default text search configuration will be set to "english".
+2026-12-07T11:45:30-0600 management-001 postgres[39076]: 
+2026-12-07T11:45:30-0600 management-001 postgres[39076]: Data page checksums are disabled.
+2026-12-07T11:45:30-0600 management-001 postgres[39076]: 
+2026-12-07T11:45:30-0600 management-001 postgres[39076]: fixing permissions on existing directory /var/lib/postgresql/data ... ok
+2026-12-07T11:45:30-0600 management-001 postgres[39076]: creating subdirectories ... ok
+2026-12-07T11:45:30-0600 management-001 postgres[39076]: selecting default max_connections ... 100
+2026-12-07T11:45:30-0600 management-001 postgres[39076]: selecting default shared_buffers ... 128MB
+2026-12-07T11:45:30-0600 management-001 postgres[39076]: selecting default timezone ... UTC
+2026-12-07T11:45:30-0600 management-001 postgres[39076]: selecting dynamic shared memory implementation ... posix
+2026-12-07T11:45:30-0600 management-001 postgres[39076]: creating configuration files ... ok
+2026-12-07T11:45:31-0600 management-001 postgres[39076]: running bootstrap script ... ok
+2026-12-07T11:45:31-0600 management-001 postgres[39076]: sh: locale: not found
+2026-12-07T11:45:31-0600 management-001 postgres[39076]: 2026-12-07 17:45:31.211 UTC [22] WARNING:  no usable system locales were found
+2026-12-07T11:45:31-0600 management-001 postgres[39076]: performing post-bootstrap initialization ... ok
+2026-12-07T11:45:31-0600 management-001 postgres[39076]: syncing data to disk ... ok
+2026-12-07T11:45:31-0600 management-001 postgres[39076]: 
+2026-12-07T11:45:31-0600 management-001 postgres[39076]: Success. You can now start the database server using:
+2026-12-07T11:45:31-0600 management-001 postgres[39076]: 
+2026-12-07T11:45:31-0600 management-001 postgres[39076]:     pg_ctl -D /var/lib/postgresql/data -l logfile start
+2026-12-07T11:45:31-0600 management-001 postgres[39076]: 
+2026-12-07T11:45:31-0600 management-001 postgres[39076]: 
+2026-12-07T11:45:31-0600 management-001 postgres[39076]: WARNING: enabling "trust" authentication for local connections
+2026-12-07T11:45:31-0600 management-001 postgres[39076]: You can change this by editing pg_hba.conf or using the option -A, or
+2026-12-07T11:45:31-0600 management-001 postgres[39076]: --auth-local and --auth-host, the next time you run initdb.
+2026-12-07T11:45:31-0600 management-001 postgres[39076]: waiting for server to start....2026-12-07 17:45:31.778 UTC [26] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+2026-12-07T11:45:31-0600 management-001 postgres[39076]: 2026-12-07 17:45:31.797 UTC [27] LOG:  database system was shut down at 2026-12-07 17:45:31 UTC
+2026-12-07T11:45:31-0600 management-001 postgres[39076]: 2026-12-07 17:45:31.803 UTC [26] LOG:  database system is ready to accept connections
+2026-12-07T11:45:31-0600 management-001 postgres[39076]:  done
+2026-12-07T11:45:31-0600 management-001 postgres[39076]: server started
+2026-12-07T11:45:32-0600 management-001 postgres[39076]: CREATE DATABASE
+2026-12-07T11:45:32-0600 management-001 postgres[39076]: 
+2026-12-07T11:45:32-0600 management-001 postgres[39076]: 
+2026-12-07T11:45:32-0600 management-001 postgres[39076]: /usr/local/bin/docker-entrypoint.sh: sourcing /docker-entrypoint-initdb.d/multi-psql-db.sh
+2026-12-07T11:45:32-0600 management-001 postgres[39076]: Multiple database creation requested: hmsds:smd-user:3c8c81ec46bcae39
+2026-12-07T11:45:32-0600 management-001 postgres[39076]: Creating: db=hmsds user=smd-user
+2026-12-07T11:45:32-0600 management-001 postgres[39076]:   Creating user 'smd-user' and database 'hmsds'
+2026-12-07T11:45:32-0600 management-001 postgres[39076]: CREATE ROLE
+2026-12-07T11:45:32-0600 management-001 postgres[39076]: CREATE DATABASE
+2026-12-07T11:45:32-0600 management-001 postgres[39076]: GRANT
+2026-12-07T11:45:32-0600 management-001 postgres[39076]: Multiple databases created
+2026-12-07T11:45:32-0600 management-001 postgres[39076]: 
+2026-12-07T11:45:32-0600 management-001 postgres[39076]: waiting for server to shut down....2026-12-07 17:45:32.464 UTC [26] LOG:  received fast shutdown request
+2026-12-07T11:45:32-0600 management-001 postgres[39076]: 2026-12-07 17:45:32.466 UTC [26] LOG:  aborting any active transactions
+2026-12-07T11:45:32-0600 management-001 postgres[39076]: 2026-12-07 17:45:32.466 UTC [26] LOG:  background worker "logical replication launcher" (PID 33) exited with exit code 1
+2026-12-07T11:45:32-0600 management-001 postgres[39076]: 2026-12-07 17:45:32.467 UTC [28] LOG:  shutting down
+2026-12-07T11:45:32-0600 management-001 postgres[39076]: 2026-12-07 17:45:32.482 UTC [26] LOG:  database system is shut down
+2026-12-07T11:45:32-0600 management-001 postgres[39076]:  done
+2026-12-07T11:45:32-0600 management-001 postgres[39076]: server stopped
+2026-12-07T11:45:32-0600 management-001 postgres[39076]: 
+2026-12-07T11:45:32-0600 management-001 postgres[39076]: PostgreSQL init process complete; ready for start up.
+2026-12-07T11:45:32-0600 management-001 postgres[39076]: 
+2026-12-07T11:45:32-0600 management-001 postgres[39076]: 2026-12-07 17:45:32.573 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+2026-12-07T11:45:32-0600 management-001 postgres[39076]: 2026-12-07 17:45:32.573 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+2026-12-07T11:45:32-0600 management-001 postgres[39076]: 2026-12-07 17:45:32.575 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+2026-12-07T11:45:32-0600 management-001 postgres[39076]: 2026-12-07 17:45:32.596 UTC [51] LOG:  database system was shut down at 2026-12-07 17:45:32 UTC
+2026-12-07T11:45:32-0600 management-001 postgres[39076]: 2026-12-07 17:45:32.601 UTC [1] LOG:  database system is ready to accept connections
+2026-12-07T11:45:48-0600 management-001 postgres[39076]: 2026-12-07 17:45:48.447 UTC [61] ERROR:  duplicate key value violates unique constraint "comp_eth_interfaces_pkey"
+2026-12-07T11:45:48-0600 management-001 postgres[39076]: 2026-12-07 17:45:48.447 UTC [61] DETAIL:  Key (id)=(5254000c0285) already exists.
+2026-12-07T11:45:48-0600 management-001 postgres[39076]: 2026-12-07 17:45:48.447 UTC [61] STATEMENT:  INSERT INTO comp_eth_interfaces (id,description,macaddr,last_update,compid,comptype,ip_addresses) VALUES ($1,$2,$3,$4,$5,$6,$7)
