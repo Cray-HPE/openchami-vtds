@@ -46,3 +46,8 @@ branch 'test-run/main-261207171906' set up to track 'origin/test-run/main-261207
 To github.com:Cray-HPE/openchami-vtds.git
    f628752..c49c59e  test-run/main-261207171906 -> test-run/main-261207171906
 branch 'test-run/main-261207171906' set up to track 'origin/test-run/main-261207171906'.
+[test-run/main-261207171906 fd0c5ca] Test run main-261207171906 DEPLOYING [6]
+ 3 files changed, 9 insertions(+)
+To github.com:Cray-HPE/openchami-vtds.git
+   c49c59e..fd0c5ca  test-run/main-261207171906 -> test-run/main-261207171906
+branch 'test-run/main-261207171906' set up to track 'origin/test-run/main-261207171906'.
