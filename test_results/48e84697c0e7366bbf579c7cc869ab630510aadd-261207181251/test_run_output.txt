@@ -7,3 +7,12 @@ remote:
 To github.com:Cray-HPE/openchami-vtds.git
  * [new branch]      test-run/48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251 -> test-run/48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251
 branch 'test-run/48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251' set up to track 'origin/test-run/48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251'.
+[test-run/48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251 50eded5] Test run 48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251 PENDING
+ 4 files changed, 169 insertions(+)
+ create mode 100644 test_results/48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251/config.yaml
+ create mode 100644 test_results/48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251/deploy_output.txt
+ create mode 100644 test_results/48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251/status
+ create mode 100644 test_results/48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251/test_run_output.txt
+To github.com:Cray-HPE/openchami-vtds.git
+   1bf9523..50eded5  test-run/48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251 -> test-run/48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251
+branch 'test-run/48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251' set up to track 'origin/test-run/48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251'.
