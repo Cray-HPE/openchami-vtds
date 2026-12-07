@@ -373,3 +373,8 @@ branch 'test-run/48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251' set up t
 To github.com:Cray-HPE/openchami-vtds.git
    f65e5eb..36ee83f  test-run/48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251 -> test-run/48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251
 branch 'test-run/48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251' set up to track 'origin/test-run/48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251'.
+[test-run/48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251 a5019d7] Test run 48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251 REMOVED
+ 9 files changed, 352 insertions(+), 48 deletions(-)
+To github.com:Cray-HPE/openchami-vtds.git
+   36ee83f..a5019d7  test-run/48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251 -> test-run/48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251
+branch 'test-run/48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251' set up to track 'origin/test-run/48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251'.
