@@ -18,7 +18,7 @@ host_blade_network: &id001
     link:
       connected_blades:
       - addresses:
-        - 52:54:00:15:7e:19
+        - 52:54:00:46:08:d1
         blade_class: host-blade
       - addresses: []
         blade_class: compute-blade
@@ -64,7 +64,7 @@ networks:
       link:
         connected_blades:
         - addresses:
-          - 52:54:00:4e:b3:26
+          - 52:54:00:a4:97:78
           blade_class: host-blade
         family: AF_PACKET
     application_metadata:
@@ -123,22 +123,22 @@ networks:
       link:
         connected_blades:
         - addresses:
-          - 52:54:00:0c:02:85
-          - 52:54:00:d5:13:8a
-          - 52:54:00:e6:ae:b8
-          - 52:54:00:13:8a:e5
-          - 52:54:00:b4:21:4e
-          - 52:54:00:ef:ce:22
-          - 52:54:00:24:ee:57
-          - 52:54:00:9e:00:8e
-          - 52:54:00:d7:d5:e0
-          - 52:54:00:da:04:f0
-          - 52:54:00:62:7a:ec
-          - 52:54:00:f0:43:04
-          - 52:54:00:5b:76:c9
-          - 52:54:00:f5:c6:f0
-          - 52:54:00:c3:d7:91
-          - 52:54:00:c6:8f:18
+          - 52:54:00:f0:3e:b8
+          - 52:54:00:49:36:b5
+          - 52:54:00:ff:f5:42
+          - 52:54:00:eb:20:be
+          - 52:54:00:c2:de:9d
+          - 52:54:00:f2:eb:40
+          - 52:54:00:36:a0:52
+          - 52:54:00:59:3f:b0
+          - 52:54:00:6a:0a:1c
+          - 52:54:00:e4:6d:a1
+          - 52:54:00:c7:f5:02
+          - 52:54:00:5f:79:a5
+          - 52:54:00:70:51:84
+          - 52:54:00:16:90:26
+          - 52:54:00:8c:e3:df
+          - 52:54:00:32:64:e2
           blade_class: host-blade
         family: AF_PACKET
     blade_interconnect: blade-interconnect
@@ -190,7 +190,7 @@ networks:
       link:
         connected_blades:
         - addresses:
-          - 52:54:00:ed:cd:8e
+          - 52:54:00:36:d6:1b
           blade_class: host-blade
         family: AF_PACKET
     application_metadata:
@@ -241,10 +241,10 @@ node_classes:
             mode: static
           layer_2:
             addresses:
-            - 52:54:00:7e:29:09
-            - 52:54:00:df:40:d8
-            - 52:54:00:4d:fb:a4
-            - 52:54:00:97:18:21
+            - 52:54:00:c5:f8:53
+            - 52:54:00:00:8f:f2
+            - 52:54:00:ed:a6:46
+            - 52:54:00:35:4e:8e
             family: AF_PACKET
         cluster_network: bladenet
         delete: false
@@ -272,10 +272,10 @@ node_classes:
             mode: reserved
           layer_2:
             addresses:
-            - 52:54:00:66:1f:b4
-            - 52:54:00:6c:f6:71
-            - 52:54:00:d1:be:c7
-            - 52:54:00:c6:96:69
+            - 52:54:00:c6:ed:63
+            - 52:54:00:9e:38:c5
+            - 52:54:00:8e:69:e0
+            - 52:54:00:7d:68:38
             family: AF_PACKET
         cluster_network: compnet
     node_count: 4
@@ -391,7 +391,7 @@ node_classes:
             mode: static
           layer_2:
             addresses:
-            - 52:54:00:cb:96:2d
+            - 52:54:00:66:63:65
             family: AF_PACKET
         cluster_network: bladenet
         delete: false
@@ -411,7 +411,7 @@ node_classes:
             mode: static
           layer_2:
             addresses:
-            - 52:54:00:ab:3f:51
+            - 52:54:00:5c:8c:57
             family: AF_PACKET
         cluster_network: compnet
       hardware_network:
@@ -430,7 +430,7 @@ node_classes:
             mode: static
           layer_2:
             addresses:
-            - 52:54:00:62:fe:86
+            - 52:54:00:56:b5:d5
             family: AF_PACKET
         cluster_network: hwmgtnet
       management_network:
@@ -449,7 +449,7 @@ node_classes:
             mode: static
           layer_2:
             addresses:
-            - 52:54:00:4b:44:d1
+            - 52:54:00:8c:f9:4f
             family: AF_PACKET
         cluster_network: mgmtnet
     node_count: 1
