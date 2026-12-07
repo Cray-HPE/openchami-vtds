@@ -18,3 +18,11 @@ To github.com:Cray-HPE/openchami-vtds.git
 branch 'test-run/48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251' set up to track 'origin/test-run/48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251'.
 [test-run/48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251 0116648] Test run 48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251 configured
  2 files changed, 11 insertions(+), 2 deletions(-)
+[test-run/48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251 47372d1] Test run 48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251 DEPLOYING [1]
+ 5 files changed, 1388 insertions(+)
+ create mode 100644 test_results/48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251/full_config.yaml
+ create mode 100644 test_results/48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251/vtds-build/provider/logs/common-get-project-id-err.txt
+ create mode 100644 test_results/48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251/vtds-build/provider/logs/common-get-project-id-out.txt
+To github.com:Cray-HPE/openchami-vtds.git
+   50eded5..47372d1  test-run/48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251 -> test-run/48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251
+branch 'test-run/48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251' set up to track 'origin/test-run/48e84697c0e7366bbf579c7cc869ab630510aadd-261207181251'.
