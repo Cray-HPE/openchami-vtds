@@ -1,0 +1,97 @@
+2026-12-08T14:31:22-0600 management-001 systemd[1]: Starting The acme-register container...
+2026-12-08T14:31:22-0600 management-001 acme-register[39937]: Trying to pull docker.io/neilpang/acme.sh:3.1.1...
+2026-12-08T14:31:23-0600 management-001 acme-register[39937]: Getting image source signatures
+2026-12-08T14:31:23-0600 management-001 acme-register[39937]: Copying blob sha256:542f0952a2820bbb28ffb4b0589016dd9ddee22536f98d245753af95021ef19c
+2026-12-08T14:31:23-0600 management-001 acme-register[39937]: Copying blob sha256:f18232174bc91741fdf3da96d85011092101a032a93a388b79e99e69c2d5c870
+2026-12-08T14:31:23-0600 management-001 acme-register[39937]: Copying blob sha256:b448fb97981449855efb4b9cc947d52b00f22539c0cf6a5ec154f03f719a9436
+2026-12-08T14:31:23-0600 management-001 acme-register[39937]: Copying blob sha256:72e812fe18e320676d4dc052ecbde237f13b42d82e64a10a302592b3b1186a95
+2026-12-08T14:31:23-0600 management-001 acme-register[39937]: Copying blob sha256:e1c05a122b77c6441e68e7cef923897e984d91f568a05d2ed81a11a201e4367b
+2026-12-08T14:31:23-0600 management-001 acme-register[39937]: Copying blob sha256:6c3421d9c005627f600f5a6a32b334d31329eafe6ad9767331229bace02fc960
+2026-12-08T14:31:23-0600 management-001 acme-register[39937]: Copying blob sha256:31ff36987a048d89b82fc20d5c3e76b993da9c83fbf0ded2b3bce69ef1c8def4
+2026-12-08T14:31:23-0600 management-001 acme-register[39937]: Copying blob sha256:687cadc8228054e59e85cf02cea21fe3bab10e86c8703364f6d3a6172d2f0828
+2026-12-08T14:31:23-0600 management-001 acme-register[39937]: Copying blob sha256:990dd09fbea839b7a381b548c85450d9c4379b83400b49ed06e8705db90b6f61
+2026-12-08T14:31:23-0600 management-001 acme-register[39937]: Copying blob sha256:b61740dc7be6814facffa33c6638cc40bc23ac6954d4fa4d857f0df1da422e1e
+2026-12-08T14:31:24-0600 management-001 acme-register[39937]: Copying config sha256:4e999b30cb1afa7dce13d4342ace7abb44dc0cabf7a9d51b01c1038405438356
+2026-12-08T14:31:24-0600 management-001 acme-register[39937]: Writing manifest to image destination
+2026-12-08T14:31:24-0600 management-001 podman[39937]: 2026-12-08 14:31:24.891606496 -0600 CST m=+2.149526265 container create 7dd9cbf4c06fab4f17a8930f464f4cd100d10ff394fe9bc7cf48393eb603b17b (image=docker.io/neilpang/acme.sh:3.1.1, name=acme-register, org.opencontainers.image.revision=676d76696b616c0e013ad8a9be1aedd01e4e0204, org.opencontainers.image.created=2025-04-23T18:50:28.513Z, org.opencontainers.image.title=acme.sh, org.opencontainers.image.description=A pure Unix shell script implementing ACME client protocol, org.opencontainers.image.licenses=GPL-3.0, org.opencontainers.image.source=https://github.com/acmesh-official/acme.sh, org.opencontainers.image.url=https://github.com/acmesh-official/acme.sh, org.opencontainers.image.version=3.1.1, PODMAN_SYSTEMD_UNIT=acme-register.service)
+2026-12-08T14:31:24-0600 management-001 podman[39937]: 2026-12-08 14:31:24.871820377 -0600 CST m=+2.129740195 image pull 4e999b30cb1afa7dce13d4342ace7abb44dc0cabf7a9d51b01c1038405438356 docker.io/neilpang/acme.sh:3.1.1
+2026-12-08T14:31:25-0600 management-001 podman[39937]: 2026-12-08 14:31:25.047466073 -0600 CST m=+2.305385849 container init 7dd9cbf4c06fab4f17a8930f464f4cd100d10ff394fe9bc7cf48393eb603b17b (image=docker.io/neilpang/acme.sh:3.1.1, name=acme-register, org.opencontainers.image.licenses=GPL-3.0, org.opencontainers.image.source=https://github.com/acmesh-official/acme.sh, org.opencontainers.image.url=https://github.com/acmesh-official/acme.sh, org.opencontainers.image.title=acme.sh, org.opencontainers.image.description=A pure Unix shell script implementing ACME client protocol, PODMAN_SYSTEMD_UNIT=acme-register.service, org.opencontainers.image.version=3.1.1, org.opencontainers.image.revision=676d76696b616c0e013ad8a9be1aedd01e4e0204, org.opencontainers.image.created=2025-04-23T18:50:28.513Z)
+2026-12-08T14:31:25-0600 management-001 podman[39937]: 2026-12-08 14:31:25.053550484 -0600 CST m=+2.311470259 container start 7dd9cbf4c06fab4f17a8930f464f4cd100d10ff394fe9bc7cf48393eb603b17b (image=docker.io/neilpang/acme.sh:3.1.1, name=acme-register, PODMAN_SYSTEMD_UNIT=acme-register.service, org.opencontainers.image.version=3.1.1, org.opencontainers.image.description=A pure Unix shell script implementing ACME client protocol, org.opencontainers.image.source=https://github.com/acmesh-official/acme.sh, org.opencontainers.image.url=https://github.com/acmesh-official/acme.sh, org.opencontainers.image.revision=676d76696b616c0e013ad8a9be1aedd01e4e0204, org.opencontainers.image.created=2025-04-23T18:50:28.513Z, org.opencontainers.image.title=acme.sh, org.opencontainers.image.licenses=GPL-3.0)
+2026-12-08T14:31:25-0600 management-001 podman[39937]: 2026-12-08 14:31:25.058395372 -0600 CST m=+2.316315167 container attach 7dd9cbf4c06fab4f17a8930f464f4cd100d10ff394fe9bc7cf48393eb603b17b (image=docker.io/neilpang/acme.sh:3.1.1, name=acme-register, org.opencontainers.image.source=https://github.com/acmesh-official/acme.sh, org.opencontainers.image.url=https://github.com/acmesh-official/acme.sh, org.opencontainers.image.revision=676d76696b616c0e013ad8a9be1aedd01e4e0204, org.opencontainers.image.title=acme.sh, org.opencontainers.image.licenses=GPL-3.0, PODMAN_SYSTEMD_UNIT=acme-register.service, org.opencontainers.image.version=3.1.1, org.opencontainers.image.created=2025-04-23T18:50:28.513Z, org.opencontainers.image.description=A pure Unix shell script implementing ACME client protocol)
+2026-12-08T14:31:25-0600 management-001 acme-register[40509]: [Tue Dec  8 20:31:25 UTC 2026] Using CA: https://step-ca:9000/acme/acme/directory
+2026-12-08T14:31:25-0600 management-001 acme-register[39937]: [Tue Dec  8 20:31:25 UTC 2026] Using CA: https://step-ca:9000/acme/acme/directory
+2026-12-08T14:31:25-0600 management-001 acme-register[40509]: [Tue Dec  8 20:31:25 UTC 2026] Standalone mode.
+2026-12-08T14:31:25-0600 management-001 acme-register[39937]: [Tue Dec  8 20:31:25 UTC 2026] Standalone mode.
+2026-12-08T14:31:25-0600 management-001 acme-register[40509]: [Tue Dec  8 20:31:25 UTC 2026] Account key creation OK.
+2026-12-08T14:31:25-0600 management-001 acme-register[39937]: [Tue Dec  8 20:31:25 UTC 2026] Account key creation OK.
+2026-12-08T14:31:25-0600 management-001 acme-register[40509]: [Tue Dec  8 20:31:25 UTC 2026] Registering account: https://step-ca:9000/acme/acme/directory
+2026-12-08T14:31:25-0600 management-001 acme-register[39937]: [Tue Dec  8 20:31:25 UTC 2026] Registering account: https://step-ca:9000/acme/acme/directory
+2026-12-08T14:31:25-0600 management-001 acme-register[40509]: [Tue Dec  8 20:31:25 UTC 2026] Registered
+2026-12-08T14:31:25-0600 management-001 acme-register[39937]: [Tue Dec  8 20:31:25 UTC 2026] Registered
+2026-12-08T14:31:25-0600 management-001 acme-register[40509]: [Tue Dec  8 20:31:25 UTC 2026] ACCOUNT_THUMBPRINT='2v090crRleWaYSONSYrpvyBOvFlpd0WEbDgfS-syti4'
+2026-12-08T14:31:25-0600 management-001 acme-register[39937]: [Tue Dec  8 20:31:25 UTC 2026] ACCOUNT_THUMBPRINT='2v090crRleWaYSONSYrpvyBOvFlpd0WEbDgfS-syti4'
+2026-12-08T14:31:25-0600 management-001 acme-register[40509]: [Tue Dec  8 20:31:25 UTC 2026] Creating domain key
+2026-12-08T14:31:25-0600 management-001 acme-register[39937]: [Tue Dec  8 20:31:25 UTC 2026] Creating domain key
+2026-12-08T14:31:26-0600 management-001 acme-register[40509]: [Tue Dec  8 20:31:26 UTC 2026] The domain key is here: /acme.sh/demo.openchami.cluster_ecc/demo.openchami.cluster.key
+2026-12-08T14:31:26-0600 management-001 acme-register[39937]: [Tue Dec  8 20:31:26 UTC 2026] The domain key is here: /acme.sh/demo.openchami.cluster_ecc/demo.openchami.cluster.key
+2026-12-08T14:31:26-0600 management-001 acme-register[40509]: [Tue Dec  8 20:31:26 UTC 2026] Single domain='demo.openchami.cluster'
+2026-12-08T14:31:26-0600 management-001 acme-register[39937]: [Tue Dec  8 20:31:26 UTC 2026] Single domain='demo.openchami.cluster'
+2026-12-08T14:31:26-0600 management-001 acme-register[40509]: [Tue Dec  8 20:31:26 UTC 2026] Getting webroot for domain='demo.openchami.cluster'
+2026-12-08T14:31:26-0600 management-001 acme-register[39937]: [Tue Dec  8 20:31:26 UTC 2026] Getting webroot for domain='demo.openchami.cluster'
+2026-12-08T14:31:26-0600 management-001 acme-register[39937]: [Tue Dec  8 20:31:26 UTC 2026] Verifying: demo.openchami.cluster
+2026-12-08T14:31:26-0600 management-001 acme-register[40509]: [Tue Dec  8 20:31:26 UTC 2026] Verifying: demo.openchami.cluster
+2026-12-08T14:31:26-0600 management-001 acme-register[40509]: [Tue Dec  8 20:31:26 UTC 2026] Standalone mode server
+2026-12-08T14:31:26-0600 management-001 acme-register[39937]: [Tue Dec  8 20:31:26 UTC 2026] Standalone mode server
+2026-12-08T14:31:29-0600 management-001 acme-register[40509]: [Tue Dec  8 20:31:29 UTC 2026] Success
+2026-12-08T14:31:29-0600 management-001 acme-register[39937]: [Tue Dec  8 20:31:29 UTC 2026] Success
+2026-12-08T14:31:29-0600 management-001 acme-register[40509]: [Tue Dec  8 20:31:29 UTC 2026] Verification finished, beginning signing.
+2026-12-08T14:31:29-0600 management-001 acme-register[39937]: [Tue Dec  8 20:31:29 UTC 2026] Verification finished, beginning signing.
+2026-12-08T14:31:29-0600 management-001 acme-register[40509]: [Tue Dec  8 20:31:29 UTC 2026] Let's finalize the order.
+2026-12-08T14:31:29-0600 management-001 acme-register[39937]: [Tue Dec  8 20:31:29 UTC 2026] Let's finalize the order.
+2026-12-08T14:31:29-0600 management-001 acme-register[40509]: [Tue Dec  8 20:31:29 UTC 2026] Le_OrderFinalize='https://step-ca:9000/acme/acme/order/Oongp4CTTgw8dCEWPUQqYLJNSfs5cs29/finalize'
+2026-12-08T14:31:29-0600 management-001 acme-register[39937]: [Tue Dec  8 20:31:29 UTC 2026] Le_OrderFinalize='https://step-ca:9000/acme/acme/order/Oongp4CTTgw8dCEWPUQqYLJNSfs5cs29/finalize'
+2026-12-08T14:31:29-0600 management-001 acme-register[40509]: [Tue Dec  8 20:31:29 UTC 2026] Downloading cert.
+2026-12-08T14:31:29-0600 management-001 acme-register[39937]: [Tue Dec  8 20:31:29 UTC 2026] Downloading cert.
+2026-12-08T14:31:29-0600 management-001 acme-register[40509]: [Tue Dec  8 20:31:29 UTC 2026] Le_LinkCert='https://step-ca:9000/acme/acme/certificate/bDZFMjmTYNtojq8DXDY28piLBiYnc68y'
+2026-12-08T14:31:29-0600 management-001 acme-register[39937]: [Tue Dec  8 20:31:29 UTC 2026] Le_LinkCert='https://step-ca:9000/acme/acme/certificate/bDZFMjmTYNtojq8DXDY28piLBiYnc68y'
+2026-12-08T14:31:29-0600 management-001 acme-register[40509]: [Tue Dec  8 20:31:29 UTC 2026] Cert success.
+2026-12-08T14:31:29-0600 management-001 acme-register[39937]: [Tue Dec  8 20:31:29 UTC 2026] Cert success.
+2026-12-08T14:31:29-0600 management-001 acme-register[40509]: -----BEGIN CERTIFICATE-----
+2026-12-08T14:31:29-0600 management-001 acme-register[40509]: MIICDTCCAbOgAwIBAgIRALhWTYfuu1XaQnUicxlcrAQwCgYIKoZIzj0EAwIwODES
+2026-12-08T14:31:29-0600 management-001 acme-register[40509]: MBAGA1UEChMJT3BlbkNIQU1JMSIwIAYDVQQDExlPcGVuQ0hBTUkgSW50ZXJtZWRp
+2026-12-08T14:31:29-0600 management-001 acme-register[40509]: YXRlIENBMB4XDTI2MTIwODIwMzAyNloXDTI2MTIwOTIwMzEyNlowITEfMB0GA1UE
+2026-12-08T14:31:29-0600 management-001 acme-register[40509]: AxMWZGVtby5vcGVuY2hhbWkuY2x1c3RlcjBZMBMGByqGSM49AgEGCCqGSM49AwEH
+2026-12-08T14:31:29-0600 management-001 acme-register[40509]: A0IABNH87hJVLe+5Bc0JqkQ/KKvEU/vXKrdPWFPs763ZqGUnugfB+A3Sy541AChs
+2026-12-08T14:31:29-0600 management-001 acme-register[40509]: I4wMWJ1xQX4HR6r/iuaYFGnVE76jgbQwgbEwDgYDVR0PAQH/BAQDAgeAMB0GA1Ud
+2026-12-08T14:31:29-0600 management-001 acme-register[40509]: JQQWMBQGCCsGAQUFBwMBBggrBgEFBQcDAjAdBgNVHQ4EFgQU6j8xbqy1s3JbDKav
+2026-12-08T14:31:29-0600 management-001 acme-register[40509]: wAqUC1wdcEMwHwYDVR0jBBgwFoAUvfZFpJgmA0wRaMYnNo9Fbb6nhJAwIQYDVR0R
+2026-12-08T14:31:29-0600 management-001 acme-register[40509]: BBowGIIWZGVtby5vcGVuY2hhbWkuY2x1c3RlcjAdBgwrBgEEAYKkZMYoQAEEDTAL
+2026-12-08T14:31:29-0600 management-001 acme-register[40509]: AgEGBARhY21lBAAwCgYIKoZIzj0EAwIDSAAwRQIhANOBB51SBT1yEWCvdmpcRZmZ
+2026-12-08T14:31:29-0600 management-001 acme-register[40509]: Fm+awy5UYZTM8V5HXOCAAiBOzRZ76s3A4TcbiL0VRac5hT2c5lRzX4rTbc7eyHoI
+2026-12-08T14:31:29-0600 management-001 acme-register[40509]: +w==
+2026-12-08T14:31:29-0600 management-001 acme-register[40509]: -----END CERTIFICATE-----
+2026-12-08T14:31:29-0600 management-001 acme-register[39937]: -----BEGIN CERTIFICATE-----
+2026-12-08T14:31:29-0600 management-001 acme-register[39937]: MIICDTCCAbOgAwIBAgIRALhWTYfuu1XaQnUicxlcrAQwCgYIKoZIzj0EAwIwODES
+2026-12-08T14:31:29-0600 management-001 acme-register[39937]: MBAGA1UEChMJT3BlbkNIQU1JMSIwIAYDVQQDExlPcGVuQ0hBTUkgSW50ZXJtZWRp
+2026-12-08T14:31:29-0600 management-001 acme-register[39937]: YXRlIENBMB4XDTI2MTIwODIwMzAyNloXDTI2MTIwOTIwMzEyNlowITEfMB0GA1UE
+2026-12-08T14:31:29-0600 management-001 acme-register[39937]: AxMWZGVtby5vcGVuY2hhbWkuY2x1c3RlcjBZMBMGByqGSM49AgEGCCqGSM49AwEH
+2026-12-08T14:31:29-0600 management-001 acme-register[39937]: A0IABNH87hJVLe+5Bc0JqkQ/KKvEU/vXKrdPWFPs763ZqGUnugfB+A3Sy541AChs
+2026-12-08T14:31:29-0600 management-001 acme-register[39937]: I4wMWJ1xQX4HR6r/iuaYFGnVE76jgbQwgbEwDgYDVR0PAQH/BAQDAgeAMB0GA1Ud
+2026-12-08T14:31:29-0600 management-001 acme-register[39937]: JQQWMBQGCCsGAQUFBwMBBggrBgEFBQcDAjAdBgNVHQ4EFgQU6j8xbqy1s3JbDKav
+2026-12-08T14:31:29-0600 management-001 acme-register[39937]: wAqUC1wdcEMwHwYDVR0jBBgwFoAUvfZFpJgmA0wRaMYnNo9Fbb6nhJAwIQYDVR0R
+2026-12-08T14:31:29-0600 management-001 acme-register[39937]: BBowGIIWZGVtby5vcGVuY2hhbWkuY2x1c3RlcjAdBgwrBgEEAYKkZMYoQAEEDTAL
+2026-12-08T14:31:29-0600 management-001 acme-register[39937]: AgEGBARhY21lBAAwCgYIKoZIzj0EAwIDSAAwRQIhANOBB51SBT1yEWCvdmpcRZmZ
+2026-12-08T14:31:29-0600 management-001 acme-register[39937]: Fm+awy5UYZTM8V5HXOCAAiBOzRZ76s3A4TcbiL0VRac5hT2c5lRzX4rTbc7eyHoI
+2026-12-08T14:31:29-0600 management-001 acme-register[39937]: +w==
+2026-12-08T14:31:29-0600 management-001 acme-register[39937]: -----END CERTIFICATE-----
+2026-12-08T14:31:29-0600 management-001 acme-register[40509]: [Tue Dec  8 20:31:29 UTC 2026] Your cert is in: /acme.sh/demo.openchami.cluster_ecc/demo.openchami.cluster.cer
+2026-12-08T14:31:29-0600 management-001 acme-register[39937]: [Tue Dec  8 20:31:29 UTC 2026] Your cert is in: /acme.sh/demo.openchami.cluster_ecc/demo.openchami.cluster.cer
+2026-12-08T14:31:29-0600 management-001 acme-register[40509]: [Tue Dec  8 20:31:29 UTC 2026] Your cert key is in: /acme.sh/demo.openchami.cluster_ecc/demo.openchami.cluster.key
+2026-12-08T14:31:29-0600 management-001 acme-register[39937]: [Tue Dec  8 20:31:29 UTC 2026] Your cert key is in: /acme.sh/demo.openchami.cluster_ecc/demo.openchami.cluster.key
+2026-12-08T14:31:29-0600 management-001 acme-register[40509]: [Tue Dec  8 20:31:29 UTC 2026] The intermediate CA cert is in: /acme.sh/demo.openchami.cluster_ecc/ca.cer
+2026-12-08T14:31:29-0600 management-001 acme-register[39937]: [Tue Dec  8 20:31:29 UTC 2026] The intermediate CA cert is in: /acme.sh/demo.openchami.cluster_ecc/ca.cer
+2026-12-08T14:31:29-0600 management-001 acme-register[40509]: [Tue Dec  8 20:31:29 UTC 2026] And the full-chain cert is in: /acme.sh/demo.openchami.cluster_ecc/fullchain.cer
+2026-12-08T14:31:29-0600 management-001 acme-register[39937]: [Tue Dec  8 20:31:29 UTC 2026] And the full-chain cert is in: /acme.sh/demo.openchami.cluster_ecc/fullchain.cer
+2026-12-08T14:31:29-0600 management-001 podman[39937]: 2026-12-08 14:31:29.464802161 -0600 CST m=+6.722721925 container died 7dd9cbf4c06fab4f17a8930f464f4cd100d10ff394fe9bc7cf48393eb603b17b (image=docker.io/neilpang/acme.sh:3.1.1, name=acme-register, org.opencontainers.image.url=https://github.com/acmesh-official/acme.sh, org.opencontainers.image.version=3.1.1, org.opencontainers.image.created=2025-04-23T18:50:28.513Z, org.opencontainers.image.title=acme.sh, org.opencontainers.image.description=A pure Unix shell script implementing ACME client protocol, PODMAN_SYSTEMD_UNIT=acme-register.service, org.opencontainers.image.source=https://github.com/acmesh-official/acme.sh, org.opencontainers.image.revision=676d76696b616c0e013ad8a9be1aedd01e4e0204, org.opencontainers.image.licenses=GPL-3.0)
+2026-12-08T14:31:29-0600 management-001 podman[39937]: 2026-12-08 14:31:29.782582605 -0600 CST m=+7.040502369 container remove 7dd9cbf4c06fab4f17a8930f464f4cd100d10ff394fe9bc7cf48393eb603b17b (image=docker.io/neilpang/acme.sh:3.1.1, name=acme-register, org.opencontainers.image.source=https://github.com/acmesh-official/acme.sh, org.opencontainers.image.url=https://github.com/acmesh-official/acme.sh, org.opencontainers.image.description=A pure Unix shell script implementing ACME client protocol, org.opencontainers.image.licenses=GPL-3.0, org.opencontainers.image.revision=676d76696b616c0e013ad8a9be1aedd01e4e0204, org.opencontainers.image.title=acme.sh, org.opencontainers.image.version=3.1.1, PODMAN_SYSTEMD_UNIT=acme-register.service, org.opencontainers.image.created=2025-04-23T18:50:28.513Z)
+2026-12-08T14:31:29-0600 management-001 systemd[1]: Finished The acme-register container.

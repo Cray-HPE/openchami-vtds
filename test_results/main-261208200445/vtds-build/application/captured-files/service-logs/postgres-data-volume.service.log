@@ -1,0 +1,4 @@
+2026-12-08T14:31:15-0600 management-001 systemd[1]: Starting postgres-data Volume...
+2026-12-08T14:31:15-0600 management-001 podman[38760]: 2026-12-08 14:31:15.415344158 -0600 CST m=+0.104484368 volume create postgres-data
+2026-12-08T14:31:15-0600 management-001 postgres-data-volume[38760]: postgres-data
+2026-12-08T14:31:15-0600 management-001 systemd[1]: Finished postgres-data Volume.

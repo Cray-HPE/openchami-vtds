@@ -1,0 +1,131 @@
+2026-12-08T14:31:23-0600 management-001 systemd[1]: Starting The boot-service container...
+2026-12-08T14:31:23-0600 management-001 boot-service[39981]: Generating bootstrap token for service client boot-service
+2026-12-08T14:31:23-0600 management-001 podman[39988]: 2026-12-08 14:31:23.395180475 -0600 CST m=+0.097617279 container exec a586deea12eb4efba197ed6d890958fadbd6419d86040b8e616b429b9f21143a (image=ghcr.io/openchami/tokensmith:v0.4.1, name=tokensmith, PODMAN_SYSTEMD_UNIT=tokensmith.service, org.opencontainers.image.created=2026-05-14T14:45:25Z, org.opencontainers.image.revision=81c39c4b08ef5262bb7cdc110f61aedd35a9f16f, org.opencontainers.image.title=tokensmith, org.opencontainers.image.version=0.4.1)
+2026-12-08T14:31:23-0600 management-001 boot-service[39988]: {"level":"debug","token_hash_prefix":"bdae151f","subject":"boot-service","audience":"smd","time":"2026-12-08T20:31:23Z","message":"Bootstrap token policy saved"}
+2026-12-08T14:31:23-0600 management-001 boot-service[39988]: ✓ Bootstrap token created successfully
+2026-12-08T14:31:23-0600 management-001 boot-service[39988]:   Store path: /tokensmith/data/bootstrap
+2026-12-08T14:31:23-0600 management-001 boot-service[39988]:   Token hash: bdae151ffee013e3...
+2026-12-08T14:31:23-0600 management-001 podman[40051]: 2026-12-08 14:31:23.460212894 -0600 CST m=+0.052040702 container exec_died a586deea12eb4efba197ed6d890958fadbd6419d86040b8e616b429b9f21143a (image=ghcr.io/openchami/tokensmith:v0.4.1, name=tokensmith, org.opencontainers.image.revision=81c39c4b08ef5262bb7cdc110f61aedd35a9f16f, org.opencontainers.image.title=tokensmith, org.opencontainers.image.version=0.4.1, PODMAN_SYSTEMD_UNIT=tokensmith.service, org.opencontainers.image.created=2026-05-14T14:45:25Z)
+2026-12-08T14:31:23-0600 management-001 podman[39988]: 2026-12-08 14:31:23.465358419 -0600 CST m=+0.167795220 container exec_died a586deea12eb4efba197ed6d890958fadbd6419d86040b8e616b429b9f21143a (image=ghcr.io/openchami/tokensmith:v0.4.1, name=tokensmith, org.opencontainers.image.version=0.4.1, PODMAN_SYSTEMD_UNIT=tokensmith.service, org.opencontainers.image.created=2026-05-14T14:45:25Z, org.opencontainers.image.revision=81c39c4b08ef5262bb7cdc110f61aedd35a9f16f, org.opencontainers.image.title=tokensmith)
+2026-12-08T14:31:23-0600 management-001 boot-service[39981]: Creating secret boot-service-bootstrap-token
+2026-12-08T14:31:23-0600 management-001 podman[40097]: 2026-12-08 14:31:23.535850282 -0600 CST m=+0.018706509 secret create e3d8a9bd7cc05c90ba57a2a72
+2026-12-08T14:31:23-0600 management-001 boot-service[40097]: e3d8a9bd7cc05c90ba57a2a72
+2026-12-08T14:31:23-0600 management-001 boot-service[40108]: Trying to pull ghcr.io/openchami/boot-service:v0.3.1...
+2026-12-08T14:31:23-0600 management-001 boot-service[40108]: Pulling image //ghcr.io/openchami/boot-service:v0.3.1 inside systemd: setting pull timeout to 5m0s
+2026-12-08T14:31:24-0600 management-001 boot-service[40108]: Getting image source signatures
+2026-12-08T14:31:24-0600 management-001 boot-service[40108]: Copying blob sha256:7c12895b777bcaa8ccae0605b4de635b68fc32d60fa08f421dc3818bf55ee212
+2026-12-08T14:31:24-0600 management-001 boot-service[40108]: Copying blob sha256:990a9c434e5e0f11549a8d4a41a1991e621b04e30cd63269adbc97b1dc38fd7e
+2026-12-08T14:31:24-0600 management-001 boot-service[40108]: Copying blob sha256:bf7a4185f01524837d19abde915ffde84e64368b250f5b5e9f6f75aea62a11d4
+2026-12-08T14:31:24-0600 management-001 boot-service[40108]: Copying blob sha256:a5789fc40e828c4e7467626e3f69ec5dea8e5da22fe660db8ae6d16f777b0bbf
+2026-12-08T14:31:24-0600 management-001 boot-service[40108]: Copying blob sha256:39dc083afc39bd8dc43d456fe7ff7d39292e593bb2769972c11bb2e5f9119386
+2026-12-08T14:31:24-0600 management-001 boot-service[40108]: Copying blob sha256:2780920e5dbfbe103d03a583ed75345306e572ec5a48cb10361f046767d9f29a
+2026-12-08T14:31:24-0600 management-001 boot-service[40108]: Copying blob sha256:3214acf345c0cc6bbdb56b698a41ccdefc624a09d6beb0d38b5de0b2303ecaf4
+2026-12-08T14:31:24-0600 management-001 boot-service[40108]: Copying blob sha256:52630fc75a18675c530ed9eba5f55eca09b03e91bd5bc15307918bbc1a7e7296
+2026-12-08T14:31:24-0600 management-001 boot-service[40108]: Copying blob sha256:dd64bf2dd177757451a98fcdc999a339c35dee5d9872d8f4dc69c8f3c4dd0112
+2026-12-08T14:31:24-0600 management-001 boot-service[40108]: Copying blob sha256:b839dfae01f66e15c6a8b63520557ed315bdfe036342fa7a0c537259f10d7a9a
+2026-12-08T14:31:25-0600 management-001 boot-service[40108]: Copying blob sha256:dcaa5a89b0ccda4b283e16d0b4d0891cd93d5fe05c6798f7806781a6a2d84354
+2026-12-08T14:31:25-0600 management-001 boot-service[40108]: Copying blob sha256:069d1e267530c2e681fbd4d481553b4d05f98082b18fafac86e7f12996dddd0b
+2026-12-08T14:31:25-0600 management-001 boot-service[40108]: Copying blob sha256:5fb29e9deae0bbb616883ba5bb8a99eaed51b6bd15be0de62f5c443b921f49a8
+2026-12-08T14:31:25-0600 management-001 boot-service[40108]: Copying blob sha256:7906087159350eb1cfd1f28bb41f99669ed65173c30d55afc852ba874115aeff
+2026-12-08T14:31:26-0600 management-001 boot-service[40108]: Copying config sha256:f9b902a0f5b2a06f80220a84fdd0d31568275300a2a2f795fec094ea4802ef13
+2026-12-08T14:31:26-0600 management-001 boot-service[40108]: Writing manifest to image destination
+2026-12-08T14:31:26-0600 management-001 podman[40108]: 2026-12-08 14:31:26.489011386 -0600 CST m=+2.932622026 image pull f9b902a0f5b2a06f80220a84fdd0d31568275300a2a2f795fec094ea4802ef13 ghcr.io/openchami/boot-service:v0.3.1
+2026-12-08T14:31:26-0600 management-001 podman[40108]: 2026-12-08 14:31:26.502900908 -0600 CST m=+2.946511490 volume create boot-service-data
+2026-12-08T14:31:26-0600 management-001 podman[40108]: 2026-12-08 14:31:26.513203191 -0600 CST m=+2.956813773 container create ad2f7a067c929c7e8741aa657a27388accc93ba9b83d2b264d2b2cf62d908e01 (image=ghcr.io/openchami/boot-service:v0.3.1, name=boot-service, org.opencontainers.image.created=2026-08-04T17:09:46Z, org.opencontainers.image.revision=8f2a84e7742866a2ba66d67a70c09061231bd12b, org.opencontainers.image.title=boot-service, org.opencontainers.image.version=0.3.1, PODMAN_SYSTEMD_UNIT=boot-service.service)
+2026-12-08T14:31:26-0600 management-001 podman[40108]: 2026-12-08 14:31:26.614598183 -0600 CST m=+3.058208771 container init ad2f7a067c929c7e8741aa657a27388accc93ba9b83d2b264d2b2cf62d908e01 (image=ghcr.io/openchami/boot-service:v0.3.1, name=boot-service, org.opencontainers.image.version=0.3.1, PODMAN_SYSTEMD_UNIT=boot-service.service, org.opencontainers.image.created=2026-08-04T17:09:46Z, org.opencontainers.image.revision=8f2a84e7742866a2ba66d67a70c09061231bd12b, org.opencontainers.image.title=boot-service)
+2026-12-08T14:31:26-0600 management-001 systemd[1]: Started The boot-service container.
+2026-12-08T14:31:26-0600 management-001 podman[40108]: 2026-12-08 14:31:26.62789756 -0600 CST m=+3.071508144 container start ad2f7a067c929c7e8741aa657a27388accc93ba9b83d2b264d2b2cf62d908e01 (image=ghcr.io/openchami/boot-service:v0.3.1, name=boot-service, PODMAN_SYSTEMD_UNIT=boot-service.service, org.opencontainers.image.created=2026-08-04T17:09:46Z, org.opencontainers.image.revision=8f2a84e7742866a2ba66d67a70c09061231bd12b, org.opencontainers.image.title=boot-service, org.opencontainers.image.version=0.3.1)
+2026-12-08T14:31:26-0600 management-001 boot-service[40108]: ad2f7a067c929c7e8741aa657a27388accc93ba9b83d2b264d2b2cf62d908e01
+2026-12-08T14:31:26-0600 management-001 boot-service[41703]: 2026/12/08 20:31:26 Using config file: /etc/boot-service/config.yaml
+2026-12-08T14:31:26-0600 management-001 boot-service[41703]: 2026/12/08 20:31:26 Starting boot service with configuration:
+2026-12-08T14:31:26-0600 management-001 boot-service[41703]: 2026/12/08 20:31:26   Server: 0.0.0.0:8081
+2026-12-08T14:31:26-0600 management-001 boot-service[41703]: 2026/12/08 20:31:26   Storage: file (/app/data)
+2026-12-08T14:31:26-0600 management-001 boot-service[41703]: 2026/12/08 20:31:26   Features: auth=true, hsm=true, metrics=true, legacy-api=false
+2026-12-08T14:31:26-0600 management-001 boot-service[41703]: 2026/12/08 20:31:26 HSM token exchange config: endpoint=http://tokensmith:8080/oauth/token target=smd scope_hint=[] bootstrap_token_present=true bootstrap_token_source=config
+2026-12-08T14:31:26-0600 management-001 boot-service[41703]: smd: 2026/12/08 20:31:26 initializing HSM service token exchange: endpoint=http://tokensmith:8080/oauth/token target=smd scope_hint= bootstrap_token_present=true max_attempts=5
+2026-12-08T14:31:26-0600 management-001 boot-service[41703]: 2026/12/08 20:31:26 HSM auth enabled via TokenSmith service-token exchange (target=smd)
+2026-12-08T14:31:26-0600 management-001 boot-service[41703]: 2026/12/08 20:31:26 HSM integration enabled and healthy at: http://smd:27779
+2026-12-08T14:31:26-0600 management-001 boot-service[41703]: bootscript: 2026/12/08 20:31:26 Initialized with HSM provider
+2026-12-08T14:31:26-0600 management-001 boot-service[41703]: bootscript: 2026/12/08 20:31:26 Starting background sync with hsm provider
+2026-12-08T14:31:26-0600 management-001 boot-service[41703]: bootscript: 2026/12/08 20:31:26 Starting HSM sync worker (interval: 5m0s)
+2026-12-08T14:31:26-0600 management-001 boot-service[41703]: 2026/12/08 20:31:26 HSM background sync enabled (interval: 5 minutes)
+2026-12-08T14:31:26-0600 management-001 boot-service[41703]: 2026/12/08 20:31:26 Legacy BSS API disabled (set enable_legacy_api to true to enable /boot/v1/* endpoints)
+2026-12-08T14:31:26-0600 management-001 boot-service[41703]: 2026/12/08 20:31:26 Server starting on 0.0.0.0:8081
+2026-12-08T14:31:26-0600 management-001 boot-service[41703]: 2026/12/08 20:31:26 Modern API available at: /nodes, /bootconfigurations
+2026-12-08T14:31:26-0600 management-001 boot-service[41703]: 2026/12/08 20:31:26 Metrics server starting on 0.0.0.0:9090
+2026-12-08T14:31:26-0600 management-001 boot-service[41703]: bootscript: 2026/12/08 20:31:26 HSM is ready, starting sync operations
+2026-12-08T14:31:26-0600 management-001 boot-service[41703]: bootscript: 2026/12/08 20:31:26 Starting HSM node synchronization
+2026-12-08T14:31:26-0600 management-001 boot-service[41703]: smd: 2026/12/08 20:31:26 Retrieved 0 components from HSM
+2026-12-08T14:31:26-0600 management-001 boot-service[41703]: bootscript: 2026/12/08 20:31:26 Found 0 compute nodes in HSM
+2026-12-08T14:31:26-0600 management-001 boot-service[41703]: smd: 2026/12/08 20:31:26 Retrieved 0 ethernet interfaces from HSM
+2026-12-08T14:31:26-0600 management-001 boot-service[41703]: 2026/12/08 20:31:26 [boot-service/3Ul1JkkmOf-000001] "GET http://0.0.0.0:8081/nodes HTTP/1.1" from 127.0.0.1:46866 - 200 3B in 480.94µs
+2026-12-08T14:31:26-0600 management-001 boot-service[41703]: bootscript: 2026/12/08 20:31:26 HSM sync complete: 0 created, 0 updated, 0 skipped
+2026-12-08T14:36:26-0600 management-001 boot-service[41703]: bootscript: 2026/12/08 20:36:26 Starting HSM node synchronization
+2026-12-08T14:36:26-0600 management-001 boot-service[41703]: smd: 2026/12/08 20:36:26 Retrieved 5 components from HSM
+2026-12-08T14:36:26-0600 management-001 boot-service[41703]: bootscript: 2026/12/08 20:36:26 Found 4 compute nodes in HSM
+2026-12-08T14:36:26-0600 management-001 boot-service[41703]: smd: 2026/12/08 20:36:26 Retrieved 5 ethernet interfaces from HSM
+2026-12-08T14:36:26-0600 management-001 boot-service[41703]: 2026/12/08 20:36:26 [boot-service/3Ul1JkkmOf-000002] "GET http://0.0.0.0:8081/nodes HTTP/1.1" from 127.0.0.1:59120 - 200 3B in 166.163µs
+2026-12-08T14:36:26-0600 management-001 boot-service[41703]: smd: 2026/12/08 20:36:26 Retrieved 1 group memberships from HSM for component x2000c0s0b0n0
+2026-12-08T14:36:26-0600 management-001 boot-service[41703]: 2026/12/08 20:36:26 [boot-service/3Ul1JkkmOf-000003] "POST http://0.0.0.0:8081/nodes HTTP/1.1" from 127.0.0.1:59120 - 201 303B in 365.307µs
+2026-12-08T14:36:26-0600 management-001 boot-service[41703]: bootscript: 2026/12/08 20:36:26 Created node x2000c0s0b0n0 from HSM
+2026-12-08T14:36:26-0600 management-001 boot-service[41703]: smd: 2026/12/08 20:36:26 Retrieved 1 group memberships from HSM for component x2000c0s0b0n1
+2026-12-08T14:36:26-0600 management-001 boot-service[41703]: 2026/12/08 20:36:26 [boot-service/3Ul1JkkmOf-000004] "POST http://0.0.0.0:8081/nodes HTTP/1.1" from 127.0.0.1:59120 - 201 303B in 197.973µs
+2026-12-08T14:36:26-0600 management-001 boot-service[41703]: bootscript: 2026/12/08 20:36:26 Created node x2000c0s0b0n1 from HSM
+2026-12-08T14:36:26-0600 management-001 boot-service[41703]: smd: 2026/12/08 20:36:26 Retrieved 1 group memberships from HSM for component x2000c0s0b0n2
+2026-12-08T14:36:26-0600 management-001 boot-service[41703]: 2026/12/08 20:36:26 [boot-service/3Ul1JkkmOf-000005] "POST http://0.0.0.0:8081/nodes HTTP/1.1" from 127.0.0.1:59120 - 201 303B in 222.383µs
+2026-12-08T14:36:26-0600 management-001 boot-service[41703]: bootscript: 2026/12/08 20:36:26 Created node x2000c0s0b0n2 from HSM
+2026-12-08T14:36:26-0600 management-001 boot-service[41703]: smd: 2026/12/08 20:36:26 Retrieved 1 group memberships from HSM for component x2000c0s0b0n3
+2026-12-08T14:36:26-0600 management-001 boot-service[41703]: 2026/12/08 20:36:26 [boot-service/3Ul1JkkmOf-000006] "POST http://0.0.0.0:8081/nodes HTTP/1.1" from 127.0.0.1:59120 - 201 303B in 287.529µs
+2026-12-08T14:36:26-0600 management-001 boot-service[41703]: bootscript: 2026/12/08 20:36:26 Created node x2000c0s0b0n3 from HSM
+2026-12-08T14:36:26-0600 management-001 boot-service[41703]: bootscript: 2026/12/08 20:36:26 HSM sync complete: 4 created, 0 updated, 0 skipped
+2026-12-08T14:41:26-0600 management-001 boot-service[41703]: bootscript: 2026/12/08 20:41:26 Starting HSM node synchronization
+2026-12-08T14:41:26-0600 management-001 boot-service[41703]: smd: 2026/12/08 20:41:26 HSM components cache hit
+2026-12-08T14:41:26-0600 management-001 boot-service[41703]: bootscript: 2026/12/08 20:41:26 Found 4 compute nodes in HSM
+2026-12-08T14:41:26-0600 management-001 boot-service[41703]: smd: 2026/12/08 20:41:26 HSM ethernet interfaces cache hit
+2026-12-08T14:41:26-0600 management-001 boot-service[41703]: 2026/12/08 20:41:26 [boot-service/3Ul1JkkmOf-000007] "GET http://0.0.0.0:8081/nodes HTTP/1.1" from 127.0.0.1:38928 - 200 1214B in 467.53µs
+2026-12-08T14:41:26-0600 management-001 boot-service[41703]: smd: 2026/12/08 20:41:26 HSM membership cache hit for x2000c0s0b0n0
+2026-12-08T14:41:26-0600 management-001 boot-service[41703]: smd: 2026/12/08 20:41:26 HSM membership cache hit for x2000c0s0b0n1
+2026-12-08T14:41:26-0600 management-001 boot-service[41703]: smd: 2026/12/08 20:41:26 HSM membership cache hit for x2000c0s0b0n2
+2026-12-08T14:41:26-0600 management-001 boot-service[41703]: smd: 2026/12/08 20:41:26 HSM membership cache hit for x2000c0s0b0n3
+2026-12-08T14:41:26-0600 management-001 boot-service[41703]: bootscript: 2026/12/08 20:41:26 HSM sync complete: 0 created, 0 updated, 4 skipped
+2026-12-08T14:44:45-0600 management-001 boot-service[41703]: 2026/12/08 20:44:45 [boot-service/3Ul1JkkmOf-000008] "POST http://demo.openchami.cluster:8443/bootconfigurations HTTP/1.1" from 10.2.1.2 - 201 809B in 689.559µs
+2026-12-08T14:45:34-0600 management-001 boot-service[41703]: bootscript: 2026/12/08 20:45:34 Generating boot script for identifier: 52:54:00:a1:fe:c2
+2026-12-08T14:45:34-0600 management-001 boot-service[41703]: 2026/12/08 20:45:34 [boot-service/3Ul1JkkmOf-000010] "GET http://0.0.0.0:8081/nodes HTTP/1.1" from 127.0.0.1:59262 - 200 1214B in 423.505µs
+2026-12-08T14:45:34-0600 management-001 boot-service[41703]: 2026/12/08 20:45:34 [boot-service/3Ul1JkkmOf-000011] "GET http://0.0.0.0:8081/bootconfigurations HTTP/1.1" from 127.0.0.1:59262 - 200 811B in 331.425µs
+2026-12-08T14:45:34-0600 management-001 boot-service[41703]: bootscript: 2026/12/08 20:45:34 Generated boot script for node x2000c0s0b0n0 using config 
+2026-12-08T14:45:34-0600 management-001 boot-service[41703]: 2026/12/08 20:45:34 [boot-service/3Ul1JkkmOf-000009] "GET http://10.2.1.2:8081/bootscript?mac=52:54:00:a1:fe:c2 HTTP/1.1" from 10.2.1.32 - 200 1113B in 2.969801ms
+2026-12-08T14:45:55-0600 management-001 boot-service[41703]: bootscript: 2026/12/08 20:45:55 Generating boot script for identifier: 52:54:00:17:d1:5b
+2026-12-08T14:45:55-0600 management-001 boot-service[41703]: 2026/12/08 20:45:55 [boot-service/3Ul1JkkmOf-000013] "GET http://0.0.0.0:8081/nodes HTTP/1.1" from 127.0.0.1:59262 - 200 1214B in 225.645µs
+2026-12-08T14:45:55-0600 management-001 boot-service[41703]: 2026/12/08 20:45:55 [boot-service/3Ul1JkkmOf-000014] "GET http://0.0.0.0:8081/bootconfigurations HTTP/1.1" from 127.0.0.1:59262 - 200 811B in 178.064µs
+2026-12-08T14:45:55-0600 management-001 boot-service[41703]: bootscript: 2026/12/08 20:45:55 Generated boot script for node x2000c0s0b0n1 using config 
+2026-12-08T14:45:55-0600 management-001 boot-service[41703]: 2026/12/08 20:45:55 [boot-service/3Ul1JkkmOf-000012] "GET http://10.2.1.2:8081/bootscript?mac=52:54:00:17:d1:5b HTTP/1.1" from 10.2.1.33 - 200 1113B in 1.790931ms
+2026-12-08T14:46:16-0600 management-001 boot-service[41703]: bootscript: 2026/12/08 20:46:16 Generating boot script for identifier: 52:54:00:7c:4b:ce
+2026-12-08T14:46:16-0600 management-001 boot-service[41703]: 2026/12/08 20:46:16 [boot-service/3Ul1JkkmOf-000016] "GET http://0.0.0.0:8081/nodes HTTP/1.1" from 127.0.0.1:59262 - 200 1214B in 207.238µs
+2026-12-08T14:46:16-0600 management-001 boot-service[41703]: 2026/12/08 20:46:16 [boot-service/3Ul1JkkmOf-000017] "GET http://0.0.0.0:8081/bootconfigurations HTTP/1.1" from 127.0.0.1:59262 - 200 811B in 162.22µs
+2026-12-08T14:46:16-0600 management-001 boot-service[41703]: bootscript: 2026/12/08 20:46:16 Generated boot script for node x2000c0s0b0n2 using config 
+2026-12-08T14:46:16-0600 management-001 boot-service[41703]: 2026/12/08 20:46:16 [boot-service/3Ul1JkkmOf-000015] "GET http://10.2.1.2:8081/bootscript?mac=52:54:00:7c:4b:ce HTTP/1.1" from 10.2.1.34 - 200 1113B in 1.745181ms
+2026-12-08T14:46:26-0600 management-001 boot-service[41703]: bootscript: 2026/12/08 20:46:26 Starting HSM node synchronization
+2026-12-08T14:46:26-0600 management-001 boot-service[41703]: smd: 2026/12/08 20:46:26 Retrieved 5 components from HSM
+2026-12-08T14:46:26-0600 management-001 boot-service[41703]: bootscript: 2026/12/08 20:46:26 Found 4 compute nodes in HSM
+2026-12-08T14:46:26-0600 management-001 boot-service[41703]: smd: 2026/12/08 20:46:26 Retrieved 5 ethernet interfaces from HSM
+2026-12-08T14:46:26-0600 management-001 boot-service[41703]: 2026/12/08 20:46:26 [boot-service/3Ul1JkkmOf-000018] "GET http://0.0.0.0:8081/nodes HTTP/1.1" from 127.0.0.1:59262 - 200 1214B in 321.719µs
+2026-12-08T14:46:26-0600 management-001 boot-service[41703]: smd: 2026/12/08 20:46:26 Retrieved 1 group memberships from HSM for component x2000c0s0b0n0
+2026-12-08T14:46:26-0600 management-001 boot-service[41703]: smd: 2026/12/08 20:46:26 Retrieved 1 group memberships from HSM for component x2000c0s0b0n1
+2026-12-08T14:46:26-0600 management-001 boot-service[41703]: smd: 2026/12/08 20:46:26 Retrieved 1 group memberships from HSM for component x2000c0s0b0n2
+2026-12-08T14:46:26-0600 management-001 boot-service[41703]: smd: 2026/12/08 20:46:26 Retrieved 1 group memberships from HSM for component x2000c0s0b0n3
+2026-12-08T14:46:26-0600 management-001 boot-service[41703]: bootscript: 2026/12/08 20:46:26 HSM sync complete: 0 created, 0 updated, 4 skipped
+2026-12-08T14:46:37-0600 management-001 boot-service[41703]: bootscript: 2026/12/08 20:46:37 Generating boot script for identifier: 52:54:00:e7:31:cc
+2026-12-08T14:46:37-0600 management-001 boot-service[41703]: 2026/12/08 20:46:37 [boot-service/3Ul1JkkmOf-000020] "GET http://0.0.0.0:8081/nodes HTTP/1.1" from 127.0.0.1:59262 - 200 1214B in 198.689µs
+2026-12-08T14:46:37-0600 management-001 boot-service[41703]: 2026/12/08 20:46:37 [boot-service/3Ul1JkkmOf-000021] "GET http://0.0.0.0:8081/bootconfigurations HTTP/1.1" from 127.0.0.1:59262 - 200 811B in 143.802µs
+2026-12-08T14:46:37-0600 management-001 boot-service[41703]: bootscript: 2026/12/08 20:46:37 Generated boot script for node x2000c0s0b0n3 using config 
+2026-12-08T14:46:37-0600 management-001 boot-service[41703]: 2026/12/08 20:46:37 [boot-service/3Ul1JkkmOf-000019] "GET http://10.2.1.2:8081/bootscript?mac=52:54:00:e7:31:cc HTTP/1.1" from 10.2.1.35 - 200 1113B in 1.298539ms
+2026-12-08T14:51:26-0600 management-001 boot-service[41703]: bootscript: 2026/12/08 20:51:26 Starting HSM node synchronization
+2026-12-08T14:51:26-0600 management-001 boot-service[41703]: smd: 2026/12/08 20:51:26 HSM components cache hit
+2026-12-08T14:51:26-0600 management-001 boot-service[41703]: bootscript: 2026/12/08 20:51:26 Found 4 compute nodes in HSM
+2026-12-08T14:51:26-0600 management-001 boot-service[41703]: smd: 2026/12/08 20:51:26 HSM ethernet interfaces cache hit
+2026-12-08T14:51:26-0600 management-001 boot-service[41703]: 2026/12/08 20:51:26 [boot-service/3Ul1JkkmOf-000022] "GET http://0.0.0.0:8081/nodes HTTP/1.1" from 127.0.0.1:43924 - 200 1214B in 318.328µs
+2026-12-08T14:51:26-0600 management-001 boot-service[41703]: smd: 2026/12/08 20:51:26 HSM membership cache hit for x2000c0s0b0n0
+2026-12-08T14:51:26-0600 management-001 boot-service[41703]: smd: 2026/12/08 20:51:26 HSM membership cache hit for x2000c0s0b0n1
+2026-12-08T14:51:26-0600 management-001 boot-service[41703]: smd: 2026/12/08 20:51:26 HSM membership cache hit for x2000c0s0b0n2
+2026-12-08T14:51:26-0600 management-001 boot-service[41703]: smd: 2026/12/08 20:51:26 HSM membership cache hit for x2000c0s0b0n3
+2026-12-08T14:51:26-0600 management-001 boot-service[41703]: bootscript: 2026/12/08 20:51:26 HSM sync complete: 0 created, 0 updated, 4 skipped
