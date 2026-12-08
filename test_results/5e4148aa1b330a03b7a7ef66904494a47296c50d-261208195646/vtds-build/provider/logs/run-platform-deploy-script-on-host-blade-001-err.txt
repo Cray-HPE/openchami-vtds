@@ -1,0 +1,26 @@
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+W: Failed to fetch http://us-west1.gce.archive.ubuntu.com/ubuntu/dists/jammy/InRelease  503  Service Unavailable [IP: 35.203.132.55 80]
+W: Failed to fetch http://us-west1.gce.archive.ubuntu.com/ubuntu/dists/jammy-updates/InRelease  503  Service Unavailable [IP: 35.203.132.55 80]
+W: Failed to fetch http://us-west1.gce.archive.ubuntu.com/ubuntu/dists/jammy-backports/InRelease  503  Service Unavailable [IP: 35.203.132.55 80]
+W: Some index files failed to download. They have been ignored, or old ones used instead.
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+debconf: delaying package configuration, since apt-utils is not installed
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+debconf: delaying package configuration, since apt-utils is not installed
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+E: Unable to locate package kea
+E: Unable to locate package nftables
+E: Package 'bridge-utils' has no installation candidate
+E: Unable to locate package virtinst
+E: Unable to locate package libguestfs-tools
+E: Package 'python3-libvirt' has no installation candidate
+E: Unable to locate package mkisofs
+ERROR: command 'apt install -y kea iputils-ping dnsutils emacs vim nftables bridge-utils libvirt-daemon-system virtinst qemu-kvm libvirt-clients libguestfs-tools python3-libvirt mkisofs libvirt-dev apache2-utils dnsmasq python3.10 python3-pip python3.10-venv git libvirt-dev apache2-utils nginx' failed
