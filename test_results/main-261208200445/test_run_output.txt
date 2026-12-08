@@ -9,3 +9,12 @@ remote:
 To github.com:Cray-HPE/openchami-vtds.git
  * [new branch]      test-run/main-261208200445 -> test-run/main-261208200445
 branch 'test-run/main-261208200445' set up to track 'origin/test-run/main-261208200445'.
+[test-run/main-261208200445 6fbf9a4] Test run main-261208200445 PENDING
+ 4 files changed, 171 insertions(+)
+ create mode 100644 test_results/main-261208200445/config.yaml
+ create mode 100644 test_results/main-261208200445/deploy_output.txt
+ create mode 100644 test_results/main-261208200445/status
+ create mode 100644 test_results/main-261208200445/test_run_output.txt
+To github.com:Cray-HPE/openchami-vtds.git
+   6585d32..6fbf9a4  test-run/main-261208200445 -> test-run/main-261208200445
+branch 'test-run/main-261208200445' set up to track 'origin/test-run/main-261208200445'.
