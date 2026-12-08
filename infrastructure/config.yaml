@@ -42,7 +42,7 @@ core:
       source_type: git
       metadata:
         url: "http://github.com/Cray-HPE/vtds-provider-gcp.git"
-        version: main
+        version: more-resilient-remove
     platform:
       package: vtds-platform-ubuntu
       module: vtds_platform_ubuntu
