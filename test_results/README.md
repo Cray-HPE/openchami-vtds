@@ -163,7 +163,7 @@ will indicate the last updated time. A human or automated tool auditing
 the status of test runs can then use the most recent time stamp to
 detect a failed or stuck test and clean up after it.
 
-In addition to these states, the test rn can also fail in the wrapper
+In addition to these states, the test run can also fail in the wrapper
 script that run it for reasons related to the test itself. In that
 case, the final state will be `TEST_RUN_BROKE` and the information
 needed to disgnose the issue will be found in `test_run_output.txt`.
