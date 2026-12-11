@@ -42,7 +42,7 @@ step process:
    a) Periodically reports progress in the monitoring loop
    a) Collects final results and send a final commit to the branch
 
-More information on test results can be found in the [Test Results README](./test_results/README.md).
+More information on test results can be found in the [Test Results README](test_results/README.md).
 
 # Resources Used
 
@@ -57,11 +57,11 @@ The bastion test runner itself is vTDS deployed using
 
 These layers are configured by
 
-- [a canned provider layer configuration overlay](https://github.com/Cray-HPE/vtds-configs/layers/provider/gcp/provider-gcp-openchami-tester.yaml)
-- [a canned platform layer configuration overlay](https://github.com/Cray-HPE/vtds-configs/layers/platform/ubuntu/platform-ubuntu-openchami-tester.yaml)
-- [a canned mock cluster layer configuration overlay](https://github.com/Cray-HPE/vtds-configs/layers/cluster/mock/cluster-mock-openchami-tester.yaml)
-- [a canned application layer configuration overlay](https://github.com/Cray-HPE/vtds-configs/layers/application/ubuntu/application-ubuntu-openchami-tester.yaml)
-- a local configuration file derived from [this example](https://github.com/Cray-HPE/vtds-configs/core-configs/vtds-openchami-test-runner.yaml)
+- [a canned provider layer configuration overlay](https://github.com/Cray-HPE/vtds-configs/blob/main/layers/provider/gcp/provider-gcp-openchami-tester.yaml)
+- [a canned platform layer configuration overlay](https://github.com/Cray-HPE/vtds-configs/blob/main/layers/platform/ubuntu/platform-ubuntu-openchami-tester.yaml)
+- [a canned mock cluster layer configuration overlay](https://github.com/Cray-HPE/vtds-configs/blob/main/layers/cluster/mock/cluster-mock-openchami-tester.yaml)
+- [a canned application layer configuration overlay](https://github.com/Cray-HPE/vtds-configs/blob/main/layers/application/ubuntu/application-ubuntu-openchami-tester.yaml)
+- a local configuration file derived from [this example](https://github.com/Cray-HPE/vtds-configs/blob/main/core-configs/vtds-openchami-test-runner.yaml)
 
 The reason a mock cluster is used here is because no actual cluster
 needs to be created for the test runner. The test runner runs natively
@@ -77,14 +77,14 @@ The vTDS Cluster used for deploying OpenCHAMI is deployed using the
 
 These layers are configured by
 
-- [a canned provider layer configuration overlay](https://github.com/Cray-HPE/vtds-configs/layers/provider/gcp/provider-gcp-OpenChami.yaml)
-- [a canned platform layer configuration overlay](https://github.com/Cray-HPE/vtds-configs/layers/platform/ubuntu/platform-ubuntu-OpenChami.yaml)
-- [a canned mock cluster layer configuration overlay](https://github.com/Cray-HPE/vtds-configs/layers/cluster/kvm/cluster-kvm-OpenChami.yaml)
-- [a canned application layer configuration overlay](https://github.com/Cray-HPE/vtds-configs/layers/application/ubuntu/application-ubuntu-OpenChami.yaml)
-- [a local configuration file](./infrastructure/config.yaml) provided by this repo
+- [a canned provider layer configuration overlay](https://github.com/Cray-HPE/vtds-configs/blob/main/layers/provider/gcp/provider-gcp-OpenChami.yaml)
+- [a canned platform layer configuration overlay](https://github.com/Cray-HPE/vtds-configs/blob/main/layers/platform/ubuntu/platform-ubuntu-OpenChami.yaml)
+- [a canned mock cluster layer configuration overlay](https://github.com/Cray-HPE/vtds-configs/blob/main/layers/cluster/kvm/cluster-kvm-OpenChami.yaml)
+- [a canned application layer configuration overlay](https://github.com/Cray-HPE/vtds-configs/blob/main/layers/application/ubuntu/application-ubuntu-OpenChami.yaml)
+- [a local configuration file](infrastructure/config.yaml) provided by this repo
 
 The
-[vTDS Core Layer repository README](https://github.com/cray-hpe/vtds-core/README.md)
+[vTDS Core Layer repository README](https://github.com/cray-hpe/vtds-core/blob/main/README.md)
 provides a good starting point for learning about vTDS. The
-[vTDS OpenCHAMI Application Layer README](https://github.com/cray-hpe/vtds-application-openchami/README.md)
+[vTDS OpenCHAMI Application Layer README](https://github.com/cray-hpe/vtds-application-openchami/blob/main/README.md)
 provides a getting started with OpenCHAMI on vTDS guide.
