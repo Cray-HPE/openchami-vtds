@@ -1,0 +1,4 @@
+2026-12-14T14:22:28-0600 management-001 systemd[1]: Starting OpenCHAMI Internal Network...
+2026-12-14T14:22:29-0600 management-001 podman[38566]: 2026-12-14 14:22:29.004909259 -0600 CST m=+0.051554632 network create e48ce43356886f0eaec1e485d982abd08fa395cd1de93a1bdeb431785ac4896a (name=openchami-internal, type=bridge)
+2026-12-14T14:22:29-0600 management-001 openchami-internal-network[38566]: openchami-internal
+2026-12-14T14:22:29-0600 management-001 systemd[1]: Finished OpenCHAMI Internal Network.
